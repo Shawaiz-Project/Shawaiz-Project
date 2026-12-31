@@ -651,6 +651,12 @@ tbody th small {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
+.source-kind {
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.3;
+  text-wrap: balance;
+}
 .visual {
   width: 100%;
   padding: 0;

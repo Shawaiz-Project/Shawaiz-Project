@@ -8,7 +8,8 @@
     "access": "Showcase",
     "owner": "",
     "repo": "",
-    "demo": "https://advance-data-mining.vercel.app/"
+    "demo": "https://advance-data-mining.vercel.app/",
+    "preview": "Project artwork"
   },
   {
     "title": "EvoRAG",
@@ -19,7 +20,8 @@
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/EvoRAG",
-    "demo": ""
+    "demo": "",
+    "preview": "Project artwork"
   },
   {
     "title": "AgriSmart",
@@ -30,7 +32,8 @@
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/AgriSmart-Mobile-and-web-App-v1",
-    "demo": ""
+    "demo": "",
+    "preview": "Project artwork"
   },
   {
     "title": "ARCLine POS",
@@ -41,7 +44,8 @@
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "Project artwork"
   },
   {
     "title": "TopoLite-KD",
@@ -52,7 +56,8 @@
     "access": "Study",
     "owner": "",
     "repo": "https://github.com/Shawaiz-Project/Research-Papers",
-    "demo": ""
+    "demo": "",
+    "preview": "Project artwork"
   },
   {
     "title": "AI Detector",
@@ -63,7 +68,8 @@
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": "https://ai-detector-shawaiz.vercel.app/"
+    "demo": "https://ai-detector-shawaiz.vercel.app/",
+    "preview": "Project artwork"
   },
   {
     "title": "Evershine Academy",
@@ -74,7 +80,8 @@
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/EverShineAcademy-App",
-    "demo": ""
+    "demo": "",
+    "preview": "Project artwork"
   },
   {
     "title": "Shanakht",
@@ -85,7 +92,8 @@
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/KYC-API-for-Pakistani-CNIC-with-Advanced-Card-Processing",
-    "demo": ""
+    "demo": "",
+    "preview": "Project artwork"
   },
   {
     "title": "Uploadly",
@@ -96,18 +104,20 @@
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/Share-url-website",
-    "demo": ""
+    "demo": "",
+    "preview": "Project artwork"
   },
   {
     "title": "Digital Toolkit Hub",
     "category": "Tools",
-    "image": "media/icons/wrench.svg",
+    "image": "media/screenshots/digital-toolkit-hub.jpg",
     "description": "Explore math calculators, data visualizations and operating system simulations in one workspace.",
     "stack": "React · Vite · TypeScript",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": "https://digital-toolkit-hub.vercel.app/"
+    "demo": "https://digital-toolkit-hub.vercel.app/",
+    "preview": "App screenshot"
   },
   {
     "title": "MineFlow",
@@ -118,29 +128,32 @@
     "access": "Showcase",
     "owner": "",
     "repo": "",
-    "demo": "https://data-mining-v1.vercel.app/"
+    "demo": "https://data-mining-v1.vercel.app/",
+    "preview": "Illustration"
   },
   {
     "title": "CCMS Data Scraper",
     "category": "Data",
-    "image": "media/icons/table.svg",
+    "image": "media/screenshots/ccms-data-scraper.jpg",
     "description": "Turn complaint records into structured tables for analysis and reporting.",
     "stack": "Data extraction · Automation",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": "https://ccms-data-scraper.vercel.app/"
+    "demo": "https://ccms-data-scraper.vercel.app/",
+    "preview": "Documentation"
   },
   {
     "title": "Content Hub",
     "category": "Tools",
-    "image": "media/icons/images.svg",
+    "image": "media/screenshots/content-hub.jpg",
     "description": "Organize uploaded media and share content through web links.",
     "stack": "Web · Media management",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": "https://content-hub--almalm7329.replit.app/"
+    "demo": "https://content-hub--almalm7329.replit.app/",
+    "preview": "Template preview"
   },
   {
     "title": "AutoStatAgent",
@@ -151,7 +164,8 @@
     "access": "Study",
     "owner": "",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "Illustration"
   },
   {
     "title": "FHIR Claim Analysis",
@@ -162,7 +176,8 @@
     "access": "Study",
     "owner": "",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "Illustration"
   },
   {
     "title": "Behavioral & Financial Analysis",
@@ -173,7 +188,8 @@
     "access": "Study",
     "owner": "",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "Illustration"
   },
   {
     "title": "Grass Segmentation",
@@ -184,7 +200,8 @@
     "access": "Study",
     "owner": "",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "Illustration"
   },
   {
     "title": "Automated Reporting",
@@ -195,513 +212,560 @@
     "access": "Study",
     "owner": "",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "Illustration"
   },
   {
     "title": "Data Failure Risk Equation",
     "category": "Research",
-    "image": "media/icons/gauge.svg",
+    "image": "media/screenshots/data-failure-risk-equation.jpg",
     "description": "Combine missing values, data drift and model uncertainty into an explainable risk score.",
     "stack": "Python · Monitoring · MLOps",
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/Data-Failure-Risk-Equation",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "BISE Gujranwala",
     "category": "Data",
-    "image": "media/icons/graduation-cap.svg",
+    "image": "media/screenshots/bise-gujranwala.jpg",
     "description": "Explore SSC examination outcomes through an interactive results dashboard.",
     "stack": "Education · Analytics",
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/Bise-GRW-Matric-Result-Analysis",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "Analytics Lab",
     "category": "Data",
-    "image": "media/icons/chart-column.svg",
+    "image": "media/screenshots/analytics-lab.jpg",
     "description": "Study cohort retention, Excel reconciliation and sales performance with hands-on datasets.",
     "stack": "Excel · SQL · Analytics",
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/Data-Analyst",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "Point-AD",
     "category": "Research",
-    "image": "media/icons/box.svg",
+    "image": "media/screenshots/point-ad.jpg",
     "description": "Explore zero-shot anomaly detection for three-dimensional objects.",
     "stack": "3D · Anomaly detection",
     "access": "Study",
     "owner": "",
     "repo": "https://github.com/Shawaiz-Project/Research-Papers",
-    "demo": ""
+    "demo": "",
+    "preview": "Project graphic"
   },
   {
     "title": "SmartSCM",
     "category": "AI",
-    "image": "media/icons/warehouse.svg",
+    "image": "media/screenshots/smartscm.jpg",
     "description": "Compare picking routes and group orders by warehouse zone to reduce repeated travel.",
     "stack": "Optimization · Python",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "Speech Emotion Recognition",
     "category": "AI",
-    "image": "media/icons/audio-lines.svg",
+    "image": "media/screenshots/speech-emotion-recognition.jpg",
     "description": "Explore how an audio classifier distinguishes vocal patterns from speech samples.",
     "stack": "Speech · Classification",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "Template preview"
   },
   {
     "title": "Aegis Vault",
     "category": "Apps",
-    "image": "media/icons/lock.svg",
+    "image": "media/screenshots/aegis-vault.jpg",
     "description": "Organize personal media locally with an offline Android interface.",
     "stack": "Android · On-device storage",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "README screenshot"
   },
   {
     "title": "Credit Score Analyzer",
     "category": "Data",
-    "image": "media/icons/chart-line.svg",
+    "image": "media/screenshots/credit-score-analyzer.jpg",
     "description": "Explore how individual features contribute to a credit scoring model’s output.",
     "stack": "Model interpretation · Finance",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "Template preview"
   },
   {
     "title": "AI Portfolio CMS",
     "category": "Web",
-    "image": "media/icons/panels-top-left.svg",
+    "image": "media/screenshots/ai-portfolio-cms.jpg",
     "description": "Manage portfolio sections, published work and an integrated assistant through a content editor.",
     "stack": "React · TypeScript · CMS",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "PromptHub",
     "category": "AI",
-    "image": "media/icons/message-square.svg",
+    "image": "media/screenshots/prompthub.jpg",
     "description": "Browse, organize and share prompts for language model workflows.",
     "stack": "Generative AI · Web",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "Health Horizon",
     "category": "Web",
-    "image": "media/icons/activity.svg",
+    "image": "media/screenshots/health-horizon.jpg",
     "description": "Explore preventive wellness information and symptom tracking in a web interface.",
     "stack": "React · Wellness",
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/Health-Horizon-",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "Trace Scope",
     "category": "Tools",
-    "image": "media/icons/wifi.svg",
+    "image": "media/screenshots/trace-scope.jpg",
     "description": "Measure connection speed, latency and jitter, then compare past tests.",
     "stack": "FastAPI · TypeScript",
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/trace-scope",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "MyTech",
     "category": "Web",
-    "image": "media/icons/monitor.svg",
+    "image": "media/screenshots/mytech.jpg",
     "description": "Manage a company website and its published content from an administration panel.",
     "stack": "Flask · CMS",
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/MyTech",
-    "demo": ""
+    "demo": "",
+    "preview": "Template preview"
   },
   {
     "title": "ClipFetchHD",
     "category": "Tools",
-    "image": "media/icons/video.svg",
+    "image": "media/screenshots/clipfetchhd.jpg",
     "description": "Process public media links in a web interface for saving authorized clips.",
     "stack": "TypeScript · Media",
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/clipfetchhd",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "RecipeSifter",
     "category": "Tools",
-    "image": "media/icons/utensils.svg",
+    "image": "media/screenshots/recipesifter.jpg",
     "description": "Extract ingredients and instructions from recipe pages into a focused reading view.",
     "stack": "Content extraction · Web",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "BodyMetrics Hub",
     "category": "Tools",
-    "image": "media/icons/calculator.svg",
+    "image": "media/screenshots/bodymetrics-hub.jpg",
     "description": "Explore BMI and body composition estimates using interactive calculators.",
     "stack": "Health · Calculators",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "Pocket Scan",
     "category": "Tools",
-    "image": "media/icons/scan.svg",
+    "image": "media/screenshots/pocket-scan.jpg",
     "description": "Turn document photos into readable scans on a mobile device.",
     "stack": "Imaging · Documents",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "CPU Scheduler",
     "category": "Tools",
-    "image": "media/icons/cpu.svg",
+    "image": "media/screenshots/cpu-scheduler.jpg",
     "description": "Visualize how scheduling policies affect process execution order and waiting times.",
     "stack": "Operating systems · Simulation",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "AI Math Suite",
     "category": "Apps",
-    "image": "media/icons/sigma.svg",
+    "image": "media/screenshots/ai-math-suite.jpg",
     "description": "Practice mathematical reasoning through interactive activities and games.",
     "stack": "Education · Mathematics",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "Payroll Manager",
     "category": "Apps",
-    "image": "media/icons/wallet.svg",
+    "image": "media/screenshots/payroll-manager.jpg",
     "description": "Organize pay periods and employee compensation records in a payroll interface.",
     "stack": "HR · Operations",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "Offline Media Player",
     "category": "Apps",
-    "image": "media/icons/play.svg",
+    "image": "media/screenshots/offline-media-player.jpg",
     "description": "Watch locally stored videos with playback controls that work without a connection.",
     "stack": "Video · Offline",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "WebToApp",
     "category": "Tools",
-    "image": "media/icons/smartphone.svg",
+    "image": "media/screenshots/webtoapp.jpg",
     "description": "Prepare website wrappers for mobile and desktop distribution.",
     "stack": "Android · Desktop",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "House Price Prediction",
     "category": "AI",
-    "image": "media/icons/house.svg",
+    "image": "media/screenshots/house-price-prediction.jpg",
     "description": "Estimate property values and compare predictions across locations.",
     "stack": "XGBoost · Real estate",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "Assessment Builder",
     "category": "Data",
-    "image": "media/icons/clipboard-list.svg",
+    "image": "media/screenshots/assessment-builder.jpg",
     "description": "Create custom assessments and compare score summaries across reports.",
     "stack": "Reporting · Visualization",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "Student Website CMS",
     "category": "Web",
-    "image": "media/icons/book-open.svg",
+    "image": "media/screenshots/student-website-cms.jpg",
     "description": "Manage learning content and student-facing pages through an editing interface.",
     "stack": "Education · CMS",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "Component preview"
   },
   {
-    "title": "SEO Performance Checker",
+    "title": "FinSight Guardian",
     "category": "Tools",
-    "image": "media/icons/search.svg",
-    "description": "Review web page URLs and organize search optimization findings.",
-    "stack": "Web analytics · SEO",
+    "image": "media/screenshots/finsight-guardian.jpg",
+    "description": "Check URLs for signs of phishing and financial scams.",
+    "stack": "Web · URL analysis",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "Pizza POS",
     "category": "Apps",
-    "image": "media/icons/pizza.svg",
+    "image": "media/screenshots/pizza-pos.jpg",
     "description": "Collect menu selections and manage restaurant orders at checkout.",
     "stack": "Hospitality · Retail",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "Fashion Commerce",
     "category": "Web",
-    "image": "media/icons/shopping-bag.svg",
+    "image": "media/screenshots/fashion-commerce.jpg",
     "description": "Browse a Pakistan-focused fashion catalog and manage the storefront through a full-stack application.",
     "stack": "React · TypeScript · Node.js",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "Component preview"
   },
   {
     "title": "GitHub File Uploader",
     "category": "Tools",
-    "image": "media/icons/upload.svg",
+    "image": "media/screenshots/github-file-uploader.jpg",
     "description": "Select files in a browser and send them to a repository through a dedicated upload interface.",
     "stack": "React · Express",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "Component preview"
   },
   {
     "title": "School Portal",
     "category": "Web",
-    "image": "media/icons/school.svg",
+    "image": "media/screenshots/school-portal.jpg",
     "description": "Bring admissions, academics, faculty information and school news together for families.",
     "stack": "Education · Web",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "Component preview"
   },
   {
     "title": "Media Assets",
     "category": "Learn",
-    "image": "media/icons/film.svg",
+    "image": "media/screenshots/media-assets.jpg",
     "description": "WebM icon and media resources used across web pages.",
     "stack": "WebM",
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/Assets",
-    "demo": ""
+    "demo": "",
+    "preview": "Video frame"
   },
   {
     "title": "SmartMine API",
     "category": "Data",
-    "image": "media/icons/database.svg",
+    "image": "media/screenshots/smartmine-api.jpg",
     "description": "Archived Flask service for preprocessing, association rules and classification.",
     "stack": "Python · Flask",
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/Backend_Data_Mining",
-    "demo": ""
+    "demo": "",
+    "preview": "API response"
   },
   {
     "title": "DataScraper Pro",
     "category": "Tools",
-    "image": "media/icons/table.svg",
+    "image": "media/screenshots/datascraper-pro.jpg",
     "description": "Structure web data and review collection history and analytics.",
     "stack": "Web · Automation",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "Computer Networking",
     "category": "Learn",
-    "image": "media/icons/network.svg",
+    "image": "media/screenshots/computer-networking.jpg",
     "description": "Measure browser latency and observe connection reuse.",
     "stack": "Networking",
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/Computer-Networking",
-    "demo": ""
+    "demo": "",
+    "preview": "README screenshot"
   },
   {
     "title": "Data Science Exercises",
     "category": "Learn",
-    "image": "media/icons/chart-line.svg",
+    "image": "media/screenshots/data-science-exercises.jpg",
     "description": "Compare classification errors and choose evaluation metrics.",
     "stack": "Model evaluation",
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/Data-Science",
-    "demo": ""
+    "demo": "",
+    "preview": "README screenshot"
   },
   {
     "title": "Data Scientist Study Guide",
     "category": "Learn",
-    "image": "media/icons/book-open.svg",
+    "image": "media/screenshots/data-scientist-study-guide.jpg",
     "description": "Frame a business question and check for leakage in an analysis.",
     "stack": "Analytics",
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/Data-Scientist",
-    "demo": ""
+    "demo": "",
+    "preview": "README screenshot"
   },
   {
     "title": "Evaluation Charts",
     "category": "Data",
-    "image": "media/icons/chart-pie.svg",
+    "image": "media/screenshots/evaluation-charts.jpg",
     "description": "Compare workload distributions and classifier confusion matrices.",
     "stack": "Visualization",
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/Datasets",
-    "demo": ""
+    "demo": "",
+    "preview": "Project graphic"
   },
   {
     "title": "Result Card Workbook",
     "category": "Data",
-    "image": "media/icons/table.svg",
+    "image": "media/screenshots/result-card-workbook.jpg",
     "description": "Spreadsheet template for organizing academic results.",
     "stack": "Excel",
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/Excel-Word",
-    "demo": ""
+    "demo": "",
+    "preview": "README screenshot"
   },
   {
     "title": "Information Security",
     "category": "Learn",
-    "image": "media/icons/lock.svg",
+    "image": "media/screenshots/information-security.jpg",
     "description": "Explore privacy considerations for file retention and backups.",
     "stack": "Privacy",
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/Information-Security-",
-    "demo": ""
+    "demo": "",
+    "preview": "README screenshot"
   },
   {
     "title": "Java Exercises",
     "category": "Learn",
-    "image": "media/icons/code.svg",
+    "image": "media/screenshots/java-exercises.jpg",
     "description": "Practice console input, grading and loan calculations.",
     "stack": "Java",
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/Java",
-    "demo": ""
+    "demo": "",
+    "preview": "Program output"
   },
   {
     "title": "Machine Learning Index",
     "category": "Learn",
-    "image": "media/icons/brain.svg",
+    "image": "media/screenshots/machine-learning-index.jpg",
     "description": "Starting points for classification, retrieval and vision projects.",
     "stack": "ML",
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/Machine-Learning-Projects",
-    "demo": ""
+    "demo": "",
+    "preview": "README screenshot"
   },
   {
     "title": "MATLAB Exercises",
     "category": "Learn",
-    "image": "media/icons/sigma.svg",
+    "image": "media/screenshots/matlab-exercises.jpg",
     "description": "Practice array operations and calculating averages.",
     "stack": "MATLAB",
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/MATLAB",
-    "demo": ""
+    "demo": "",
+    "preview": "README screenshot"
   },
   {
     "title": "Processes in C",
     "category": "Learn",
-    "image": "media/icons/cpu.svg",
+    "image": "media/screenshots/processes-in-c.jpg",
     "description": "Compare process and parent IDs in a Linux shell.",
     "stack": "C · Linux",
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/Operating-System-in-C",
-    "demo": ""
+    "demo": "",
+    "preview": "Program output"
   },
   {
     "title": "Payroll Manager · Alternative build",
     "category": "Apps",
-    "image": "media/icons/wallet.svg",
+    "image": "media/screenshots/payroll-manager-alternative-build.jpg",
     "description": "A second implementation of payroll and employee workflows.",
     "stack": "HR · Operations",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "Portfolio Redirect",
     "category": "Web",
-    "image": "media/icons/link.svg",
+    "image": "media/screenshots/portfolio-redirect.jpg",
     "description": "Direct visitors to my hosted portfolio using an HTML fallback.",
     "stack": "HTML · JavaScript",
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/Portfolio",
-    "demo": ""
+    "demo": "",
+    "preview": "README screenshot"
   },
   {
     "title": "Retail Operations",
     "category": "Apps",
-    "image": "media/icons/shopping-bag.svg",
+    "image": "media/screenshots/retail-operations.jpg",
     "description": "Connect the cash register to procurement, stock and sales history.",
     "stack": "Retail · Reporting",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "Private Workspace",
@@ -712,18 +776,20 @@
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "Illustration"
   },
   {
     "title": "SmartMine Media",
     "category": "Learn",
-    "image": "media/icons/images.svg",
+    "image": "media/screenshots/smartmine-media.jpg",
     "description": "Public visual assets for the data mining platform.",
     "stack": "PNG",
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/public-Images",
-    "demo": ""
+    "demo": "",
+    "preview": "Project graphic"
   },
   {
     "title": "Python Workspace",
@@ -734,248 +800,271 @@
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "Illustration"
   },
   {
     "title": "R Exercises",
     "category": "Learn",
-    "image": "media/icons/sigma.svg",
+    "image": "media/screenshots/r-exercises.jpg",
     "description": "Calculate summary statistics with numeric vectors.",
     "stack": "R",
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/R",
-    "demo": ""
+    "demo": "",
+    "preview": "README screenshot"
   },
   {
     "title": "RecipeSifter · Alternative build",
     "category": "Tools",
-    "image": "media/icons/utensils.svg",
+    "image": "media/screenshots/recipesifter-alternative-build.jpg",
     "description": "A second version of the recipe reading interface.",
     "stack": "Web · Recipes",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "Computer Vision Papers",
     "category": "Research",
-    "image": "media/icons/book-open.svg",
+    "image": "media/screenshots/computer-vision-papers.jpg",
     "description": "Research notes and experiments on 3D anomaly detection and medical imaging.",
     "stack": "Deep learning",
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/Research-Papers",
-    "demo": ""
+    "demo": "",
+    "preview": "Project graphic"
   },
   {
     "title": "Interactive Profile",
     "category": "Web",
-    "image": "media/icons/panels-top-left.svg",
+    "image": "media/screenshots/interactive-profile.jpg",
     "description": "This website, its project catalog and animated GitHub profile.",
     "stack": "HTML · CSS · JavaScript",
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/Shawaiz-Project",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "Offline Portfolio",
     "category": "Web",
-    "image": "media/icons/wifi.svg",
+    "image": "media/screenshots/offline-portfolio.jpg",
     "description": "Browse selected work and research with an offline fallback.",
     "stack": "PWA · Service worker",
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/shawaiz-project.github.io",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "Developer Portfolio",
     "category": "Web",
-    "image": "media/icons/monitor.svg",
+    "image": "media/screenshots/developer-portfolio.jpg",
     "description": "Present data science and software projects in a personal site.",
     "stack": "React · TypeScript",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "Interactive Greeting",
     "category": "Web",
-    "image": "media/icons/heart.svg",
+    "image": "media/screenshots/interactive-greeting.jpg",
     "description": "A personal greeting experience with a sequence of interactive scenes.",
     "stack": "Web",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "Introduction to GitHub",
     "category": "Learn",
-    "image": "media/icons/git-branch.svg",
+    "image": "media/screenshots/introduction-to-github.jpg",
     "description": "Practice branching, commits and pull requests in a guided exercise.",
     "stack": "GitHub Skills",
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/skills-introduction-to-github",
-    "demo": ""
+    "demo": "",
+    "preview": "README screenshot"
   },
   {
     "title": "SmartSCM · Alternative build",
     "category": "AI",
-    "image": "media/icons/warehouse.svg",
+    "image": "media/screenshots/smartscm-alternative-build.jpg",
     "description": "A second implementation of supply chain planning and picking workflows.",
     "stack": "Optimization",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "Media Link Utility",
     "category": "Tools",
-    "image": "media/icons/video.svg",
+    "image": "media/screenshots/media-link-utility.jpg",
     "description": "Manage media links for authorized downloads.",
     "stack": "Web · Video",
     "access": "Private",
     "owner": "Shawaiz-Project",
     "repo": "",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "My Anime",
     "category": "Web",
-    "image": "media/icons/film.svg",
+    "image": "media/screenshots/my-anime.jpg",
     "description": "Explore a categorized media library with detail and watch pages.",
     "stack": "React · TypeScript",
     "access": "Public",
     "owner": "Shawaiz-hub",
     "repo": "https://github.com/Shawaiz-hub/Anime",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "SmartMine Flask Service",
     "category": "Data",
-    "image": "media/icons/database.svg",
+    "image": "media/screenshots/smartmine-flask-service.jpg",
     "description": "Hub edition of the data mining backend for tabular data.",
     "stack": "Flask · Python",
     "access": "Public",
     "owner": "Shawaiz-hub",
     "repo": "https://github.com/Shawaiz-hub/Backend_Data_Mining",
-    "demo": ""
+    "demo": "",
+    "preview": "API response"
   },
   {
     "title": "Clinic Location Analytics",
     "category": "Data",
-    "image": "media/icons/map-pin.svg",
+    "image": "media/screenshots/clinic-location-analytics.jpg",
     "description": "Compare patient areas and time trends for clinic location planning.",
     "stack": "React · Analytics",
     "access": "Public",
     "owner": "Shawaiz-hub",
     "repo": "https://github.com/Shawaiz-hub/clinic-shawaiz",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "Image to Text Toolkit",
     "category": "Tools",
-    "image": "media/icons/scan.svg",
+    "image": "media/screenshots/image-to-text-toolkit.jpg",
     "description": "Extract text from images and clean documents with browser tools.",
     "stack": "OCR · TypeScript",
     "access": "Public",
     "owner": "Shawaiz-hub",
     "repo": "https://github.com/Shawaiz-hub/image-whisper-extract",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "KayoVerse",
     "category": "Web",
-    "image": "media/icons/play.svg",
+    "image": "media/screenshots/kayoverse.jpg",
     "description": "Browse a catalog of series and manage episodes through a Flask application.",
     "stack": "Flask · Python",
     "access": "Public",
     "owner": "Shawaiz-hub",
     "repo": "https://github.com/Shawaiz-hub/KayoVerse",
-    "demo": ""
+    "demo": "",
+    "preview": "Template preview"
   },
   {
     "title": "Modern Portfolio",
     "category": "Web",
-    "image": "media/icons/panels-top-left.svg",
+    "image": "media/screenshots/modern-portfolio.jpg",
     "description": "A React portfolio for exploring my professional work.",
     "stack": "React · Vite",
     "access": "Public",
     "owner": "Shawaiz-hub",
     "repo": "https://github.com/Shawaiz-hub/Modern-Portfolio-Shawaiz",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "Portfolio Flask",
     "category": "Web",
-    "image": "media/icons/monitor.svg",
+    "image": "media/screenshots/portfolio-flask.jpg",
     "description": "Render a portfolio with server-side templates and contact forms.",
     "stack": "Flask · Python",
     "access": "Public",
     "owner": "Shawaiz-hub",
     "repo": "https://github.com/Shawaiz-hub/Portfolio-Flask",
-    "demo": ""
+    "demo": "",
+    "preview": "Template preview"
   },
   {
     "title": "Portfolio Flask · Revised",
     "category": "Web",
-    "image": "media/icons/code.svg",
+    "image": "media/screenshots/portfolio-flask-revised.jpg",
     "description": "Revised server-rendered portfolio with content management.",
     "stack": "Flask · Templates",
     "access": "Public",
     "owner": "Shawaiz-hub",
     "repo": "https://github.com/Shawaiz-hub/PortFolio-New-Flask",
-    "demo": ""
+    "demo": "",
+    "preview": "Template preview"
   },
   {
     "title": "Interactive Portfolio Hub",
     "category": "Web",
-    "image": "media/icons/panels-top-left.svg",
+    "image": "media/screenshots/interactive-portfolio-hub.jpg",
     "description": "Explore a full-stack portfolio with a component-based interface.",
     "stack": "TypeScript · React",
     "access": "Public",
     "owner": "Shawaiz-hub",
     "repo": "https://github.com/Shawaiz-hub/Portfolio_Shawaiz",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "Shawaiz Hub Profile",
     "category": "Learn",
-    "image": "media/icons/book-open.svg",
+    "image": "media/screenshots/shawaiz-hub-profile.jpg",
     "description": "Profile README for my second GitHub account.",
     "stack": "Markdown",
     "access": "Public",
     "owner": "Shawaiz-hub",
     "repo": "https://github.com/Shawaiz-hub/Shawaiz-hub",
-    "demo": ""
+    "demo": "",
+    "preview": "README screenshot"
   },
   {
     "title": "Shawaiz Portfolio",
     "category": "Web",
-    "image": "media/icons/monitor.svg",
+    "image": "media/screenshots/shawaiz-portfolio.jpg",
     "description": "A personal project showcase built using React and TypeScript.",
     "stack": "React · Vite",
     "access": "Public",
     "owner": "Shawaiz-hub",
     "repo": "https://github.com/Shawaiz-hub/Shawaiz_Portfolio",
-    "demo": ""
+    "demo": "",
+    "preview": "App screenshot"
   },
   {
     "title": "SQL Exercises",
     "category": "Learn",
-    "image": "media/icons/database.svg",
+    "image": "media/screenshots/sql-exercises.jpg",
     "description": "Practice aggregates and common table expressions.",
     "stack": "SQL",
     "access": "Public",
     "owner": "Shawaiz-Project",
     "repo": "https://github.com/Shawaiz-Project/SQL",
-    "demo": ""
+    "demo": "",
+    "preview": "Query results"
   }
 ]

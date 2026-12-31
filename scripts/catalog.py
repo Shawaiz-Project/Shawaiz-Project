@@ -54,16 +54,16 @@ def table_row(p):
     title, desc, stack = map(esc, (p['title'], p['description'], p['stack']))
     image = esc(p['image'])
     assert (ROOT / p['image']).is_file()
-    label = 'Illustration' if '/icons/' in image else 'Project artwork'
+    label = esc(p['preview'])
     return f'''<tr data-access="{p['access']}" data-owner="{p['owner']}">
-<td><button class="visual" aria-label="Enlarge {title}"><img src="{image}" loading="lazy" alt="{label} for {title}"></button></td>
+<td><button class="visual" aria-label="Enlarge {title}"><img src="{image}" loading="lazy" alt="{label} for {title}"></button><small class="source-kind">{label}</small></td>
 <th scope="row"><strong>{title}</strong><small>{p['access']} {("· " + p['owner']) if p["owner"] else ""}</small></th>
 <td class="desc">{desc}<small>{stack}</small></td>
 <td class="urls">{links(p)}</td></tr>'''
 
 
 def md_row(p):
-    return f'| <img src="{p["image"]}" width="112" alt="{esc(p["title"])}"> | **{p["title"]}**<br>{p["access"]} {p["owner"]} | {p["description"]} | {links(p, True)} |'
+    return f'| <img src="{p["image"]}" width="112" alt="{esc(p["title"])}"><br><sub>{esc(p["preview"])}</sub> | **{p["title"]}**<br>{p["access"]} {p["owner"]} | {p["description"]} | {links(p, True)} |'
 
 
 web, md = [], []
