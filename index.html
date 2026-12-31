@@ -32,8 +32,8 @@
           >Shawaiz Ali</a
         >
         <nav>
-          <a href="#work">Projects</a><a href="#research">Research</a
-          ><a href="#about">About</a>
+          <a href="#work">Projects</a><a href="#tech">Stack</a
+          ><a href="#research">Research</a><a href="#about">About</a>
         </nav>
         <a class="pill" href="#contact">Get in touch ↗</a>
       </div>
@@ -41,10 +41,7 @@
     <main class="wrap">
       <section class="hero">
         <div class="intro">
-          <div class="identity">
-            <img src="media/work/profile.jpg" alt="Portrait of Shawaiz Ali" />
-            <div class="label"><i></i> Pakistan · MLOps practitioner</div>
-          </div>
+          <div class="label"><i></i> Pakistan · MLOps practitioner</div>
           <h1>Hi, I’m<br /><span>Shawaiz Ali.</span></h1>
           <h2>Data Scientist &amp; AI/ML Engineer</h2>
           <p>
@@ -53,9 +50,7 @@
           </p>
           <div class="actions">
             <a class="pill primary" href="#work">Explore projects ↓</a
-            ><a class="pill" href="https://github.com/Shawaiz-Project"
-              >GitHub ↗</a
-            >
+            ><button class="pill" id="watch">▷ Watch overview · 24s</button>
           </div>
         </div>
         <figure>
@@ -64,1571 +59,558 @@
             height="1100"
             aria-label="Flowing multicolored torus knot drawn with thousands of points"
           ></canvas>
+          <div class="portrait">
+            <img src="media/work/profile.jpg" alt="Shawaiz Ali" />
+          </div>
           <figcaption>
-            <button id="motion" aria-label="Pause animation">Ⅱ</button> Fig. 01
-            &nbsp; / &nbsp; Torus knot
+            <button id="motion" aria-label="Pause animation">Ⅱ</button> Portrait
+            motion
           </figcaption>
         </figure>
       </section>
+
+      <dialog id="film" aria-label="Shawaiz Ali portfolio film">
+        <form method="dialog"><button aria-label="Close video">×</button></form>
+        <video
+          controls
+          playsinline
+          preload="none"
+          poster="media/cover.jpg"
+          src="media/overview.mp4"
+          aria-label="Silent 24-second portfolio overview"
+        ></video>
+        <p>Shawaiz Ali · SmartMine, EvoRAG, TopoLite-KD and AgriSmart</p>
+        <a href="media/overview.mp4" download>Download MP4 ↓</a>
+      </dialog>
       <section id="work">
         <div class="label">01 / Portfolio</div>
-        <h2>Project library<span>.</span></h2>
+        <h2>Project directory<span>.</span></h2>
+        <p>
+          Browse 43 public repositories, 37 private summaries and 9 additional
+          studies and demos. Select a thumbnail to enlarge it.
+        </p>
         <div id="controls" hidden>
           <div class="tools">
-            <div id="filters">
-              <button aria-pressed="true">All</button
-              ><button aria-pressed="false">AI</button
-              ><button aria-pressed="false">Data</button
-              ><button aria-pressed="false">Apps</button
-              ><button aria-pressed="false">Tools</button
-              ><button aria-pressed="false">Research</button
-              ><button aria-pressed="false">Private</button>
-            </div>
             <input
               type="search"
-              aria-label="Search projects and tools"
-              placeholder="Search by project or tool"
+              id="search"
+              placeholder="Search projects or technologies"
+              aria-label="Search projects or technologies"
             />
+            <select id="owner" aria-label="GitHub account">
+              <option value="">All accounts</option>
+              <option>Shawaiz-Project</option>
+              <option>Shawaiz-hub</option>
+            </select>
+            <select id="access" aria-label="Visibility">
+              <option value="">All access</option>
+              <option>Public</option>
+              <option>Private</option>
+              <option>Study</option>
+              <option>Showcase</option>
+            </select>
           </div>
-          <p id="results" role="status"></p>
+          <div id="filters">
+            <button aria-pressed="true" data-category="">All</button>
+            <button data-category="AI">AI &amp; ML</button
+            ><button data-category="Web">Web</button
+            ><button data-category="Research">Research</button
+            ><button data-category="Data">Data</button
+            ><button data-category="Apps">Apps</button
+            ><button data-category="Tools">Tools</button
+            ><button data-category="Learn">Learning</button>
+          </div>
+          <div class="resultbar">
+            <output id="results" aria-live="polite"></output
+            ><button id="clear" hidden>Clear filters ×</button>
+          </div>
         </div>
-        <div class="grid">
-          <article class="card" data-type="Data" data-access="Website">
-            <button class="visual" aria-label="Enlarge SmartMine artwork">
-              <img
-                loading="lazy"
-                src="media/work/smartmine.jpg"
-                alt="SmartMine project artwork"
-              />
-            </button>
-            <div class="meta">Data / Website</div>
-            <h3>
-              <a href="https://advance-data-mining.vercel.app/">SmartMine ↗</a>
-            </h3>
-            <p>
-              Explore raw tables, preprocess columns and compare mining
-              algorithms through interactive charts.
-            </p>
-            <small>Python · React · TypeScript</small>
-          </article>
-          <article class="card" data-type="AI" data-access="Repository">
-            <button class="visual" aria-label="Enlarge EvoRAG artwork">
-              <img
-                loading="lazy"
-                src="media/work/evorag.png"
-                alt="EvoRAG project artwork"
-              />
-            </button>
-            <div class="meta">AI / Repository</div>
-            <h3>
-              <a href="https://github.com/Shawaiz-Project/EvoRAG">EvoRAG ↗</a>
-            </h3>
-            <p>
-              Compare retrieval strategies and inspect the evidence behind each
-              generated answer.
-            </p>
-            <small>RAG · Evaluation</small>
-          </article>
-          <article class="card" data-type="Apps" data-access="Repository">
-            <button class="visual" aria-label="Enlarge AgriSmart artwork">
-              <img
-                loading="lazy"
-                src="media/work/agrismart.jpg"
-                alt="AgriSmart project artwork"
-              />
-            </button>
-            <div class="meta">Apps / Repository</div>
-            <h3>
-              <a
-                href="https://github.com/Shawaiz-Project/AgriSmart-Mobile-and-web-App-v1"
-                >AgriSmart ↗</a
-              >
-            </h3>
-            <p>
-              Connect a mobile farming interface to a shared backend for crop
-              and field decisions.
-            </p>
-            <small>Agriculture · Mobile · APIs</small>
-          </article>
-          <article class="card" data-type="Apps" data-access="Private">
-            <button class="visual" aria-label="Enlarge ARCLine POS artwork">
-              <img
-                loading="lazy"
-                src="media/work/arcline-pos.jpg"
-                alt="ARCLine POS project artwork"
-              />
-            </button>
-            <div class="meta">Apps / Private</div>
-            <h3>ARCLine POS</h3>
-            <p>
-              Record sales and manage inventory at a checkout that works
-              offline.
-            </p>
-            <small>Desktop · Retail · Offline</small>
-          </article>
-          <article class="card" data-type="Research" data-access="Repository">
-            <button class="visual" aria-label="Enlarge TopoLite-KD artwork">
-              <img
-                loading="lazy"
-                src="media/work/topolite-kd.jpg"
-                alt="TopoLite-KD project artwork"
-              />
-            </button>
-            <div class="meta">Research / Repository</div>
-            <h3>
-              <a href="https://github.com/Shawaiz-Project/Research-Papers"
-                >TopoLite-KD ↗</a
-              >
-            </h3>
-            <p>
-              Study how a compact model learns from a larger teacher to classify
-              COVID-19 CT slices.
-            </p>
-            <small>Computer vision · Distillation</small>
-          </article>
-          <article class="card" data-type="AI" data-access="Website">
-            <button class="visual" aria-label="Enlarge AI Detector artwork">
-              <img
-                loading="lazy"
-                src="media/work/ai-detector.jpg"
-                alt="AI Detector project artwork"
-              />
-            </button>
-            <div class="meta">AI / Website</div>
-            <h3>
-              <a href="https://ai-detector-shawaiz.vercel.app/"
-                >AI Detector ↗</a
-              >
-            </h3>
-            <p>
-              Review language patterns in submitted text. The score is one
-              signal and cannot establish authorship.
-            </p>
-            <small>NLP · Text analysis</small>
-          </article>
-          <article class="card" data-type="Apps" data-access="Repository">
-            <button
-              class="visual"
-              aria-label="Enlarge Evershine Academy artwork"
-            >
-              <img
-                loading="lazy"
-                src="media/work/evershine.jpg"
-                alt="Evershine Academy project artwork"
-              />
-            </button>
-            <div class="meta">Apps / Repository</div>
-            <h3>
-              <a href="https://github.com/Shawaiz-Project/EverShineAcademy-App"
-                >Evershine Academy ↗</a
-              >
-            </h3>
-            <p>
-              Bring learning resources and school administration into one
-              multi-campus platform.
-            </p>
-            <small>Education · LMS · Android</small>
-          </article>
-          <article class="card" data-type="AI" data-access="Repository">
-            <button class="visual" aria-label="Enlarge Shanakht artwork">
-              <img
-                loading="lazy"
-                src="media/work/kyc.jpg"
-                alt="Shanakht project artwork"
-              />
-            </button>
-            <div class="meta">AI / Repository</div>
-            <h3>
-              <a
-                href="https://github.com/Shawaiz-Project/KYC-API-for-Pakistani-CNIC-with-Advanced-Card-Processing"
-                >Shanakht ↗</a
-              >
-            </h3>
-            <p>
-              Extract structured fields from Pakistani identity documents using
-              a card detection and OCR pipeline.
-            </p>
-            <small>OCR · Django · Vision</small>
-          </article>
-          <article class="card" data-type="Tools" data-access="Repository">
-            <button class="visual" aria-label="Enlarge Uploadly artwork">
-              <img
-                loading="lazy"
-                src="media/work/uploadly.png"
-                alt="Uploadly project artwork"
-              />
-            </button>
-            <div class="meta">Tools / Repository</div>
-            <h3>
-              <a href="https://github.com/Shawaiz-Project/Share-url-website"
-                >Uploadly ↗</a
-              >
-            </h3>
-            <p>
-              Share files and snippets using links or QR codes with access and
-              expiry controls.
-            </p>
-            <small>Django · File sharing</small>
-          </article>
-          <article class="card" data-type="Tools" data-access="Website">
-            <button
-              class="visual"
-              aria-label="Enlarge Digital Toolkit Hub artwork"
-            >
-              <div class="cover" aria-hidden="true" style="--tone: 63">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-wrench"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"
-                  />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Tools / Website</div>
-            <h3>
-              <a href="https://digital-toolkit-hub.vercel.app/"
-                >Digital Toolkit Hub ↗</a
-              >
-            </h3>
-            <p>
-              Explore math calculators, data visualizations and operating system
-              simulations in one workspace.
-            </p>
-            <small>React · Vite · TypeScript</small>
-          </article>
-          <article class="card" data-type="Data" data-access="Website">
-            <button class="visual" aria-label="Enlarge MineFlow artwork">
-              <div class="cover" aria-hidden="true" style="--tone: 110">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-network"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <rect x="16" y="16" width="6" height="6" rx="1" />
-                  <rect x="2" y="16" width="6" height="6" rx="1" />
-                  <rect x="9" y="2" width="6" height="6" rx="1" />
-                  <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3" />
-                  <path d="M12 12V8" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Data / Website</div>
-            <h3><a href="https://data-mining-v1.vercel.app/">MineFlow ↗</a></h3>
-            <p>
-              Discover frequent itemsets and association rules, train
-              classifiers and export results.
-            </p>
-            <small>Apriori · FP-Growth · Naive Bayes</small>
-          </article>
-          <article class="card" data-type="Data" data-access="Website">
-            <button
-              class="visual"
-              aria-label="Enlarge CCMS Data Scraper artwork"
-            >
-              <div class="cover" aria-hidden="true" style="--tone: 157">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-table"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M12 3v18" />
-                  <rect width="18" height="18" x="3" y="3" rx="2" />
-                  <path d="M3 9h18" />
-                  <path d="M3 15h18" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Data / Website</div>
-            <h3>
-              <a href="https://ccms-data-scraper.vercel.app/"
-                >CCMS Data Scraper ↗</a
-              >
-            </h3>
-            <p>
-              Turn complaint records into structured tables for analysis and
-              reporting.
-            </p>
-            <small>Data extraction · Automation</small>
-          </article>
-          <article class="card" data-type="Tools" data-access="Website">
-            <button class="visual" aria-label="Enlarge Content Hub artwork">
-              <div class="cover" aria-hidden="true" style="--tone: 204">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-images"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="m22 11-1.296-1.296a2.4 2.4 0 0 0-3.408 0L11 16" />
-                  <path
-                    d="M4 8a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2"
-                  />
-                  <circle cx="13" cy="7" r="1" fill="currentColor" />
-                  <rect x="8" y="2" width="14" height="14" rx="2" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Tools / Website</div>
-            <h3>
-              <a href="https://content-hub--almalm7329.replit.app/"
-                >Content Hub ↗</a
-              >
-            </h3>
-            <p>Organize uploaded media and share content through web links.</p>
-            <small>Web · Media management</small>
-          </article>
-          <article class="card" data-type="AI" data-access="Study">
-            <button class="visual" aria-label="Enlarge AutoStatAgent artwork">
-              <div class="cover" aria-hidden="true" style="--tone: 251">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-brain"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M12 18V5" />
-                  <path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4" />
-                  <path
-                    d="M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294"
-                  />
-                  <path d="M17.996 5.125a4 4 0 0 1 2.526 5.77" />
-                  <path d="M18 18a4 4 0 0 0 2-7.465" />
-                  <path
-                    d="M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517"
-                  />
-                  <path d="M6 18a4 4 0 0 1-2-7.465" />
-                  <path d="M6.004 5.125a4 4 0 0 0-2.526 5.77" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">AI / Study</div>
-            <h3>AutoStatAgent</h3>
-            <p>
-              Coordinate statistical analysis tasks across agents and collect
-              results in structured reports.
-            </p>
-            <small>LLMs · Agents · Statistics</small>
-          </article>
-          <article class="card" data-type="Research" data-access="Study">
-            <button
-              class="visual"
-              aria-label="Enlarge FHIR Claim Analysis artwork"
-            >
-              <div class="cover" aria-hidden="true" style="--tone: 298">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-heart-pulse"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"
-                  />
-                  <path d="M3.22 13H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Research / Study</div>
-            <h3>FHIR Claim Analysis</h3>
-            <p>
-              Explore healthcare claim rejection patterns using predictive
-              models and retrieval of related records.
-            </p>
-            <small>FHIR · ML · RAG</small>
-          </article>
-          <article class="card" data-type="Data" data-access="Study">
-            <button
-              class="visual"
-              aria-label="Enlarge Behavioral &amp; Financial Analysis artwork"
-            >
-              <div class="cover" aria-hidden="true" style="--tone: 345">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-chart-pie"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="M21 12c.552 0 1.005-.449.95-.998a10 10 0 0 0-8.953-8.951c-.55-.055-.998.398-.998.95v8a1 1 0 0 0 1 1z"
-                  />
-                  <path d="M21.21 15.89A10 10 0 1 1 8 2.83" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Data / Study</div>
-            <h3>Behavioral &amp; Financial Analysis</h3>
-            <p>
-              Investigate how customer behavior relates to financial patterns in
-              a banking case study.
-            </p>
-            <small>Statistics · Business intelligence</small>
-          </article>
-          <article class="card" data-type="Research" data-access="Study">
-            <button
-              class="visual"
-              aria-label="Enlarge Grass Segmentation artwork"
-            >
-              <div class="cover" aria-hidden="true" style="--tone: 32">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-sprout"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3"
-                  />
-                  <path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4" />
-                  <path d="M5 21h14" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Research / Study</div>
-            <h3>Grass Segmentation</h3>
-            <p>
-              Separate cut and uncut grass in images using a hybrid image
-              processing workflow.
-            </p>
-            <small>MATLAB · Segmentation</small>
-          </article>
-          <article class="card" data-type="Data" data-access="Study">
-            <button
-              class="visual"
-              aria-label="Enlarge Automated Reporting artwork"
-            >
-              <div class="cover" aria-hidden="true" style="--tone: 79">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-workflow"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <rect width="8" height="8" x="3" y="3" rx="2" />
-                  <path d="M7 11v4a2 2 0 0 0 2 2h4" />
-                  <rect width="8" height="8" x="13" y="13" rx="2" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Data / Study</div>
-            <h3>Automated Reporting</h3>
-            <p>
-              Collect records through APIs, clean and transform them, then
-              generate reports through linked workflows.
-            </p>
-            <small>n8n · ETL · APIs</small>
-          </article>
-          <article class="card" data-type="Research" data-access="Repository">
-            <button
-              class="visual"
-              aria-label="Enlarge Data Failure Risk Equation artwork"
-            >
-              <div class="cover" aria-hidden="true" style="--tone: 126">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-gauge"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="m12 14 4-4" />
-                  <path d="M3.34 19a10 10 0 1 1 17.32 0" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Research / Repository</div>
-            <h3>
-              <a
-                href="https://github.com/Shawaiz-Project/Data-Failure-Risk-Equation"
-                >Data Failure Risk Equation ↗</a
-              >
-            </h3>
-            <p>
-              Combine missing values, data drift and model uncertainty into an
-              explainable risk score.
-            </p>
-            <small>Python · Monitoring · MLOps</small>
-          </article>
-          <article class="card" data-type="Data" data-access="Repository">
-            <button class="visual" aria-label="Enlarge BISE Gujranwala artwork">
-              <div class="cover" aria-hidden="true" style="--tone: 173">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-graduation-cap"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"
-                  />
-                  <path d="M22 10v6" />
-                  <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Data / Repository</div>
-            <h3>
-              <a
-                href="https://github.com/Shawaiz-Project/Bise-GRW-Matric-Result-Analysis"
-                >BISE Gujranwala ↗</a
-              >
-            </h3>
-            <p>
-              Explore SSC examination outcomes through an interactive results
-              dashboard.
-            </p>
-            <small>Education · Analytics</small>
-          </article>
-          <article class="card" data-type="Data" data-access="Repository">
-            <button class="visual" aria-label="Enlarge Analytics Lab artwork">
-              <div class="cover" aria-hidden="true" style="--tone: 220">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-chart-column"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M3 3v16a2 2 0 0 0 2 2h16" />
-                  <path d="M18 17V9" />
-                  <path d="M13 17V5" />
-                  <path d="M8 17v-3" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Data / Repository</div>
-            <h3>
-              <a href="https://github.com/Shawaiz-Project/Data-Analyst"
-                >Analytics Lab ↗</a
-              >
-            </h3>
-            <p>
-              Study cohort retention, Excel reconciliation and sales performance
-              with hands-on datasets.
-            </p>
-            <small>Excel · SQL · Analytics</small>
-          </article>
-          <article class="card" data-type="Research" data-access="Repository">
-            <button class="visual" aria-label="Enlarge Point-AD artwork">
-              <div class="cover" aria-hidden="true" style="--tone: 267">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-box"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"
-                  />
-                  <path d="m3.3 7 8.7 5 8.7-5" />
-                  <path d="M12 22V12" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Research / Repository</div>
-            <h3>
-              <a href="https://github.com/Shawaiz-Project/Research-Papers"
-                >Point-AD ↗</a
-              >
-            </h3>
-            <p>
-              Explore zero-shot anomaly detection for three-dimensional objects.
-            </p>
-            <small>3D · Anomaly detection</small>
-          </article>
-          <article class="card" data-type="AI" data-access="Private">
-            <button class="visual" aria-label="Enlarge SmartSCM artwork">
-              <div class="cover" aria-hidden="true" style="--tone: 314">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-warehouse"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11" />
-                  <path
-                    d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8z"
-                  />
-                  <path d="M6 13h12" />
-                  <path d="M6 17h12" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">AI / Private</div>
-            <h3>SmartSCM</h3>
-            <p>
-              Compare picking routes and group orders by warehouse zone to
-              reduce repeated travel.
-            </p>
-            <small>Optimization · Python</small>
-          </article>
-          <article class="card" data-type="AI" data-access="Private">
-            <button
-              class="visual"
-              aria-label="Enlarge Speech Emotion Recognition artwork"
-            >
-              <div class="cover" aria-hidden="true" style="--tone: 1">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-audio-lines"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M2 10v3" />
-                  <path d="M6 6v11" />
-                  <path d="M10 3v18" />
-                  <path d="M14 8v7" />
-                  <path d="M18 5v13" />
-                  <path d="M22 10v3" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">AI / Private</div>
-            <h3>Speech Emotion Recognition</h3>
-            <p>
-              Explore how an audio classifier distinguishes vocal patterns from
-              speech samples.
-            </p>
-            <small>Speech · Classification</small>
-          </article>
-          <article class="card" data-type="Apps" data-access="Private">
-            <button class="visual" aria-label="Enlarge Aegis Vault artwork">
-              <div class="cover" aria-hidden="true" style="--tone: 48">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-lock"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
-                  <path d="M7 11V7a5 5 0 0 1 10 0v4" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Apps / Private</div>
-            <h3>Aegis Vault</h3>
-            <p>
-              Organize personal media locally with an offline Android interface.
-            </p>
-            <small>Android · On-device storage</small>
-          </article>
-          <article class="card" data-type="Data" data-access="Private">
-            <button
-              class="visual"
-              aria-label="Enlarge Credit Score Analyzer artwork"
-            >
-              <div class="cover" aria-hidden="true" style="--tone: 95">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-chart-line"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M3 3v16a2 2 0 0 0 2 2h16" />
-                  <path d="m19 9-5 5-4-4-3 3" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Data / Private</div>
-            <h3>Credit Score Analyzer</h3>
-            <p>
-              Explore how individual features contribute to a credit scoring
-              model’s output.
-            </p>
-            <small>Model interpretation · Finance</small>
-          </article>
-          <article class="card" data-type="Apps" data-access="Private">
-            <button
-              class="visual"
-              aria-label="Enlarge AI Portfolio CMS artwork"
-            >
-              <div class="cover" aria-hidden="true" style="--tone: 142">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-panels-top-left"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <rect width="18" height="18" x="3" y="3" rx="2" />
-                  <path d="M3 9h18" />
-                  <path d="M9 21V9" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Apps / Private</div>
-            <h3>AI Portfolio CMS</h3>
-            <p>
-              Manage portfolio sections, published work and an integrated
-              assistant through a content editor.
-            </p>
-            <small>React · TypeScript · CMS</small>
-          </article>
-          <article class="card" data-type="AI" data-access="Private">
-            <button class="visual" aria-label="Enlarge PromptHub artwork">
-              <div class="cover" aria-hidden="true" style="--tone: 189">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-message-square"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"
-                  />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">AI / Private</div>
-            <h3>PromptHub</h3>
-            <p>
-              Browse, organize and share prompts for language model workflows.
-            </p>
-            <small>Generative AI · Web</small>
-          </article>
-          <article class="card" data-type="Apps" data-access="Repository">
-            <button class="visual" aria-label="Enlarge Health Horizon artwork">
-              <div class="cover" aria-hidden="true" style="--tone: 236">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-activity"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"
-                  />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Apps / Repository</div>
-            <h3>
-              <a href="https://github.com/Shawaiz-Project/Health-Horizon-"
-                >Health Horizon ↗</a
-              >
-            </h3>
-            <p>
-              Explore preventive wellness information and symptom tracking in a
-              web interface.
-            </p>
-            <small>React · Wellness</small>
-          </article>
-          <article class="card" data-type="Tools" data-access="Repository">
-            <button class="visual" aria-label="Enlarge Trace Scope artwork">
-              <div class="cover" aria-hidden="true" style="--tone: 283">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-wifi"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M12 20h.01" />
-                  <path d="M2 8.82a15 15 0 0 1 20 0" />
-                  <path d="M5 12.859a10 10 0 0 1 14 0" />
-                  <path d="M8.5 16.429a5 5 0 0 1 7 0" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Tools / Repository</div>
-            <h3>
-              <a href="https://github.com/Shawaiz-Project/trace-scope"
-                >Trace Scope ↗</a
-              >
-            </h3>
-            <p>
-              Measure connection speed, latency and jitter, then compare past
-              tests.
-            </p>
-            <small>FastAPI · TypeScript</small>
-          </article>
-          <article class="card" data-type="Apps" data-access="Repository">
-            <button class="visual" aria-label="Enlarge MyTech artwork">
-              <div class="cover" aria-hidden="true" style="--tone: 330">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-monitor"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <rect width="20" height="14" x="2" y="3" rx="2" />
-                  <line x1="8" x2="16" y1="21" y2="21" />
-                  <line x1="12" x2="12" y1="17" y2="21" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Apps / Repository</div>
-            <h3>
-              <a href="https://github.com/Shawaiz-Project/MyTech">MyTech ↗</a>
-            </h3>
-            <p>
-              Manage a company website and its published content from an
-              administration panel.
-            </p>
-            <small>Flask · CMS</small>
-          </article>
-          <article class="card" data-type="Tools" data-access="Repository">
-            <button class="visual" aria-label="Enlarge ClipFetchHD artwork">
-              <div class="cover" aria-hidden="true" style="--tone: 17">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-video"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"
-                  />
-                  <rect x="2" y="6" width="14" height="12" rx="2" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Tools / Repository</div>
-            <h3>
-              <a href="https://github.com/Shawaiz-Project/clipfetchhd"
-                >ClipFetchHD ↗</a
-              >
-            </h3>
-            <p>
-              Process public media links in a web interface for saving
-              authorized clips.
-            </p>
-            <small>TypeScript · Media</small>
-          </article>
-          <article class="card" data-type="Tools" data-access="Private">
-            <button class="visual" aria-label="Enlarge RecipeSifter artwork">
-              <div class="cover" aria-hidden="true" style="--tone: 64">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-utensils"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" />
-                  <path d="M7 2v20" />
-                  <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2zm0 0v7" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Tools / Private</div>
-            <h3>RecipeSifter</h3>
-            <p>
-              Extract ingredients and instructions from recipe pages into a
-              focused reading view.
-            </p>
-            <small>Content extraction · Web</small>
-          </article>
-          <article class="card" data-type="Tools" data-access="Private">
-            <button class="visual" aria-label="Enlarge BodyMetrics Hub artwork">
-              <div class="cover" aria-hidden="true" style="--tone: 111">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-calculator"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <rect width="16" height="20" x="4" y="2" rx="2" />
-                  <line x1="8" x2="16" y1="6" y2="6" />
-                  <line x1="16" x2="16" y1="14" y2="18" />
-                  <path d="M16 10h.01" />
-                  <path d="M12 10h.01" />
-                  <path d="M8 10h.01" />
-                  <path d="M12 14h.01" />
-                  <path d="M8 14h.01" />
-                  <path d="M12 18h.01" />
-                  <path d="M8 18h.01" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Tools / Private</div>
-            <h3>BodyMetrics Hub</h3>
-            <p>
-              Explore BMI and body composition estimates using interactive
-              calculators.
-            </p>
-            <small>Health · Calculators</small>
-          </article>
-          <article class="card" data-type="Tools" data-access="Private">
-            <button class="visual" aria-label="Enlarge Pocket Scan artwork">
-              <div class="cover" aria-hidden="true" style="--tone: 158">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-scan"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M3 7V5a2 2 0 0 1 2-2h2" />
-                  <path d="M17 3h2a2 2 0 0 1 2 2v2" />
-                  <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
-                  <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Tools / Private</div>
-            <h3>Pocket Scan</h3>
-            <p>Turn document photos into readable scans on a mobile device.</p>
-            <small>Imaging · Documents</small>
-          </article>
-          <article class="card" data-type="Tools" data-access="Private">
-            <button class="visual" aria-label="Enlarge CPU Scheduler artwork">
-              <div class="cover" aria-hidden="true" style="--tone: 205">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-cpu"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M12 20v2" />
-                  <path d="M12 2v2" />
-                  <path d="M17 20v2" />
-                  <path d="M17 2v2" />
-                  <path d="M2 12h2" />
-                  <path d="M2 17h2" />
-                  <path d="M2 7h2" />
-                  <path d="M20 12h2" />
-                  <path d="M20 17h2" />
-                  <path d="M20 7h2" />
-                  <path d="M7 20v2" />
-                  <path d="M7 2v2" />
-                  <rect x="4" y="4" width="16" height="16" rx="2" />
-                  <rect x="8" y="8" width="8" height="8" rx="1" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Tools / Private</div>
-            <h3>CPU Scheduler</h3>
-            <p>
-              Visualize how scheduling policies affect process execution order
-              and waiting times.
-            </p>
-            <small>Operating systems · Simulation</small>
-          </article>
-          <article class="card" data-type="Apps" data-access="Private">
-            <button class="visual" aria-label="Enlarge AI Math Suite artwork">
-              <div class="cover" aria-hidden="true" style="--tone: 252">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-sigma"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="M18 7V5a1 1 0 0 0-1-1H6.5a.5.5 0 0 0-.4.8l4.5 6a2 2 0 0 1 0 2.4l-4.5 6a.5.5 0 0 0 .4.8H17a1 1 0 0 0 1-1v-2"
-                  />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Apps / Private</div>
-            <h3>AI Math Suite</h3>
-            <p>
-              Practice mathematical reasoning through interactive activities and
-              games.
-            </p>
-            <small>Education · Mathematics</small>
-          </article>
-          <article class="card" data-type="Apps" data-access="Private">
-            <button class="visual" aria-label="Enlarge Payroll Manager artwork">
-              <div class="cover" aria-hidden="true" style="--tone: 299">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-wallet"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"
-                  />
-                  <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Apps / Private</div>
-            <h3>Payroll Manager</h3>
-            <p>
-              Organize pay periods and employee compensation records in a
-              payroll interface.
-            </p>
-            <small>HR · Operations</small>
-          </article>
-          <article class="card" data-type="Apps" data-access="Private">
-            <button
-              class="visual"
-              aria-label="Enlarge Offline Media Player artwork"
-            >
-              <div class="cover" aria-hidden="true" style="--tone: 346">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-play"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"
-                  />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Apps / Private</div>
-            <h3>Offline Media Player</h3>
-            <p>
-              Watch locally stored videos with playback controls that work
-              without a connection.
-            </p>
-            <small>Video · Offline</small>
-          </article>
-          <article class="card" data-type="Tools" data-access="Private">
-            <button class="visual" aria-label="Enlarge WebToApp artwork">
-              <div class="cover" aria-hidden="true" style="--tone: 33">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-smartphone"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <rect x="6" y="2" width="12" height="20" rx="2" ry="2" />
-                  <path d="M12 18h.01" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Tools / Private</div>
-            <h3>WebToApp</h3>
-            <p>Prepare website wrappers for mobile and desktop distribution.</p>
-            <small>Android · Desktop</small>
-          </article>
-          <article class="card" data-type="AI" data-access="Private">
-            <button
-              class="visual"
-              aria-label="Enlarge House Price Prediction artwork"
-            >
-              <div class="cover" aria-hidden="true" style="--tone: 80">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-house"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
-                  <path
-                    d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
-                  />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">AI / Private</div>
-            <h3>House Price Prediction</h3>
-            <p>
-              Estimate property values and compare predictions across locations.
-            </p>
-            <small>XGBoost · Real estate</small>
-          </article>
-          <article class="card" data-type="Data" data-access="Private">
-            <button
-              class="visual"
-              aria-label="Enlarge Assessment Builder artwork"
-            >
-              <div class="cover" aria-hidden="true" style="--tone: 127">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-clipboard-list"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <rect width="8" height="4" x="8" y="2" rx="1" ry="1" />
-                  <path
-                    d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"
-                  />
-                  <path d="M12 11h4" />
-                  <path d="M12 16h4" />
-                  <path d="M8 11h.01" />
-                  <path d="M8 16h.01" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Data / Private</div>
-            <h3>Assessment Builder</h3>
-            <p>
-              Create custom assessments and compare score summaries across
-              reports.
-            </p>
-            <small>Reporting · Visualization</small>
-          </article>
-          <article class="card" data-type="Apps" data-access="Private">
-            <button
-              class="visual"
-              aria-label="Enlarge Student Website CMS artwork"
-            >
-              <div class="cover" aria-hidden="true" style="--tone: 174">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-book-open"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M12 5v16" />
-                  <path
-                    d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"
-                  />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Apps / Private</div>
-            <h3>Student Website CMS</h3>
-            <p>
-              Manage learning content and student-facing pages through an
-              editing interface.
-            </p>
-            <small>Education · CMS</small>
-          </article>
-          <article class="card" data-type="Tools" data-access="Private">
-            <button
-              class="visual"
-              aria-label="Enlarge SEO Performance Checker artwork"
-            >
-              <div class="cover" aria-hidden="true" style="--tone: 221">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-search"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="m21 21-4.34-4.34" />
-                  <circle cx="11" cy="11" r="8" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Tools / Private</div>
-            <h3>SEO Performance Checker</h3>
-            <p>
-              Review web page URLs and organize search optimization findings.
-            </p>
-            <small>Web analytics · SEO</small>
-          </article>
-          <article class="card" data-type="Apps" data-access="Private">
-            <button class="visual" aria-label="Enlarge Pizza POS artwork">
-              <div class="cover" aria-hidden="true" style="--tone: 268">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-pizza"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="m12 14-1 1" />
-                  <path d="m13.75 18.25-1.25 1.42" />
-                  <path d="M17.775 5.654a15.68 15.68 0 0 0-12.121 12.12" />
-                  <path d="M18.8 9.3a1 1 0 0 0 2.1 7.7" />
-                  <path
-                    d="M21.964 20.732a1 1 0 0 1-1.232 1.232l-18-5a1 1 0 0 1-.695-1.232A19.68 19.68 0 0 1 15.732 2.037a1 1 0 0 1 1.232.695z"
-                  />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Apps / Private</div>
-            <h3>Pizza POS</h3>
-            <p>
-              Collect menu selections and manage restaurant orders at checkout.
-            </p>
-            <small>Hospitality · Retail</small>
-          </article>
-          <article class="card" data-type="Apps" data-access="Private">
-            <button
-              class="visual"
-              aria-label="Enlarge Fashion Commerce artwork"
-            >
-              <div class="cover" aria-hidden="true" style="--tone: 315">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-shopping-bag"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M16 10a4 4 0 0 1-8 0" />
-                  <path d="M3.103 6.034h17.794" />
-                  <path
-                    d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"
-                  />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Apps / Private</div>
-            <h3>Fashion Commerce</h3>
-            <p>
-              Browse a Pakistan-focused fashion catalog and manage the
-              storefront through a full-stack application.
-            </p>
-            <small>React · TypeScript · Node.js</small>
-          </article>
-          <article class="card" data-type="Tools" data-access="Private">
-            <button
-              class="visual"
-              aria-label="Enlarge GitHub File Uploader artwork"
-            >
-              <div class="cover" aria-hidden="true" style="--tone: 2">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-upload"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M12 3v12" />
-                  <path d="m17 8-5-5-5 5" />
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Tools / Private</div>
-            <h3>GitHub File Uploader</h3>
-            <p>
-              Select files in a browser and send them to a repository through a
-              dedicated upload interface.
-            </p>
-            <small>React · Express</small>
-          </article>
-          <article class="card" data-type="Apps" data-access="Private">
-            <button class="visual" aria-label="Enlarge School Portal artwork">
-              <div class="cover" aria-hidden="true" style="--tone: 49">
-                <!-- @license lucide-static v1.98.0 - ISC -->
-                <svg
-                  class="lucide lucide-school"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M14 21v-3a2 2 0 0 0-4 0v3" />
-                  <path d="M18 4.933V21" />
-                  <path d="m4 6 7.106-3.79a2 2 0 0 1 1.788 0L20 6" />
-                  <path
-                    d="m6 11-3.52 2.147a1 1 0 0 0-.48.854V19a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a1 1 0 0 0-.48-.853L18 11"
-                  />
-                  <path d="M6 4.933V21" />
-                  <circle cx="12" cy="9" r="2" />
-                </svg>
-                <em>Illustration</em>
-              </div>
-            </button>
-            <div class="meta">Apps / Private</div>
-            <h3>School Portal</h3>
-            <p>
-              Bring admissions, academics, faculty information and school news
-              together for families.
-            </p>
-            <small>Education · Web</small>
-          </article>
+        <div id="library">
+          <!-- projects -->
+<div class="group" data-group="AI" style="--accent:#73f1d4">
+<table><caption>Machine learning &amp; AI <output>9</output></caption>
+<thead><tr><th>Preview</th><th>Project</th><th>Overview &amp; technology</th><th>Links</th></tr></thead>
+<tbody>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge EvoRAG"><img src="media/work/evorag.png" loading="lazy" alt="Project artwork for EvoRAG"></button></td>
+<th scope="row"><strong>EvoRAG</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Compare retrieval strategies and inspect the evidence behind each generated answer.<small>RAG · Evaluation</small></td>
+<td class="urls"><a aria-label="GitHub · EvoRAG" href="https://github.com/Shawaiz-Project/EvoRAG">GitHub ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge AI Detector"><img src="media/work/ai-detector.jpg" loading="lazy" alt="Project artwork for AI Detector"></button></td>
+<th scope="row"><strong>AI Detector</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Review language patterns in submitted text. The score is one signal and cannot establish authorship.<small>NLP · Text analysis</small></td>
+<td class="urls"><a aria-label="Demo · AI Detector" href="https://ai-detector-shawaiz.vercel.app/">Demo ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Shanakht"><img src="media/work/kyc.jpg" loading="lazy" alt="Project artwork for Shanakht"></button></td>
+<th scope="row"><strong>Shanakht</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Extract structured fields from Pakistani identity documents using a card detection and OCR pipeline.<small>OCR · Django · Vision</small></td>
+<td class="urls"><a aria-label="GitHub · Shanakht" href="https://github.com/Shawaiz-Project/KYC-API-for-Pakistani-CNIC-with-Advanced-Card-Processing">GitHub ↗</a></td></tr>
+<tr data-access="Study" data-owner="">
+<td><button class="visual" aria-label="Enlarge AutoStatAgent"><img src="media/icons/brain.svg" loading="lazy" alt="Illustration for AutoStatAgent"></button></td>
+<th scope="row"><strong>AutoStatAgent</strong><small>Study </small></th>
+<td class="desc">Coordinate statistical analysis tasks across agents and collect results in structured reports.<small>LLMs · Agents · Statistics</small></td>
+<td class="urls"><a aria-label="Ask me · AutoStatAgent" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=AutoStatAgent">Ask me ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge SmartSCM"><img src="media/icons/warehouse.svg" loading="lazy" alt="Illustration for SmartSCM"></button></td>
+<th scope="row"><strong>SmartSCM</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Compare picking routes and group orders by warehouse zone to reduce repeated travel.<small>Optimization · Python</small></td>
+<td class="urls"><a aria-label="Ask me · SmartSCM" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=SmartSCM">Ask me ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Speech Emotion Recognition"><img src="media/icons/audio-lines.svg" loading="lazy" alt="Illustration for Speech Emotion Recognition"></button></td>
+<th scope="row"><strong>Speech Emotion Recognition</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Explore how an audio classifier distinguishes vocal patterns from speech samples.<small>Speech · Classification</small></td>
+<td class="urls"><a aria-label="Ask me · Speech Emotion Recognition" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=Speech%20Emotion%20Recognition">Ask me ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge PromptHub"><img src="media/icons/message-square.svg" loading="lazy" alt="Illustration for PromptHub"></button></td>
+<th scope="row"><strong>PromptHub</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Browse, organize and share prompts for language model workflows.<small>Generative AI · Web</small></td>
+<td class="urls"><a aria-label="Ask me · PromptHub" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=PromptHub">Ask me ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge House Price Prediction"><img src="media/icons/house.svg" loading="lazy" alt="Illustration for House Price Prediction"></button></td>
+<th scope="row"><strong>House Price Prediction</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Estimate property values and compare predictions across locations.<small>XGBoost · Real estate</small></td>
+<td class="urls"><a aria-label="Ask me · House Price Prediction" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=House%20Price%20Prediction">Ask me ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge SmartSCM · Alternative build"><img src="media/icons/warehouse.svg" loading="lazy" alt="Illustration for SmartSCM · Alternative build"></button></td>
+<th scope="row"><strong>SmartSCM · Alternative build</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">A second implementation of supply chain planning and picking workflows.<small>Optimization</small></td>
+<td class="urls"><a aria-label="Ask me · SmartSCM · Alternative build" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=SmartSCM%20%C2%B7%20Alternative%20build">Ask me ↗</a></td></tr>
+</tbody></table></div>
+<div class="group" data-group="Web" style="--accent:#86c2ff">
+<table><caption>Web development <output>18</output></caption>
+<thead><tr><th>Preview</th><th>Project</th><th>Overview &amp; technology</th><th>Links</th></tr></thead>
+<tbody>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge AI Portfolio CMS"><img src="media/icons/panels-top-left.svg" loading="lazy" alt="Illustration for AI Portfolio CMS"></button></td>
+<th scope="row"><strong>AI Portfolio CMS</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Manage portfolio sections, published work and an integrated assistant through a content editor.<small>React · TypeScript · CMS</small></td>
+<td class="urls"><a aria-label="Ask me · AI Portfolio CMS" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=AI%20Portfolio%20CMS">Ask me ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Health Horizon"><img src="media/icons/activity.svg" loading="lazy" alt="Illustration for Health Horizon"></button></td>
+<th scope="row"><strong>Health Horizon</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Explore preventive wellness information and symptom tracking in a web interface.<small>React · Wellness</small></td>
+<td class="urls"><a aria-label="GitHub · Health Horizon" href="https://github.com/Shawaiz-Project/Health-Horizon-">GitHub ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge MyTech"><img src="media/icons/monitor.svg" loading="lazy" alt="Illustration for MyTech"></button></td>
+<th scope="row"><strong>MyTech</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Manage a company website and its published content from an administration panel.<small>Flask · CMS</small></td>
+<td class="urls"><a aria-label="GitHub · MyTech" href="https://github.com/Shawaiz-Project/MyTech">GitHub ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Student Website CMS"><img src="media/icons/book-open.svg" loading="lazy" alt="Illustration for Student Website CMS"></button></td>
+<th scope="row"><strong>Student Website CMS</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Manage learning content and student-facing pages through an editing interface.<small>Education · CMS</small></td>
+<td class="urls"><a aria-label="Ask me · Student Website CMS" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=Student%20Website%20CMS">Ask me ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Fashion Commerce"><img src="media/icons/shopping-bag.svg" loading="lazy" alt="Illustration for Fashion Commerce"></button></td>
+<th scope="row"><strong>Fashion Commerce</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Browse a Pakistan-focused fashion catalog and manage the storefront through a full-stack application.<small>React · TypeScript · Node.js</small></td>
+<td class="urls"><a aria-label="Ask me · Fashion Commerce" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=Fashion%20Commerce">Ask me ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge School Portal"><img src="media/icons/school.svg" loading="lazy" alt="Illustration for School Portal"></button></td>
+<th scope="row"><strong>School Portal</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Bring admissions, academics, faculty information and school news together for families.<small>Education · Web</small></td>
+<td class="urls"><a aria-label="Ask me · School Portal" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=School%20Portal">Ask me ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Portfolio Redirect"><img src="media/icons/link.svg" loading="lazy" alt="Illustration for Portfolio Redirect"></button></td>
+<th scope="row"><strong>Portfolio Redirect</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Direct visitors to my hosted portfolio using an HTML fallback.<small>HTML · JavaScript</small></td>
+<td class="urls"><a aria-label="GitHub · Portfolio Redirect" href="https://github.com/Shawaiz-Project/Portfolio">GitHub ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Interactive Profile"><img src="media/icons/panels-top-left.svg" loading="lazy" alt="Illustration for Interactive Profile"></button></td>
+<th scope="row"><strong>Interactive Profile</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">This website, its project catalog and animated GitHub profile.<small>HTML · CSS · JavaScript</small></td>
+<td class="urls"><a aria-label="GitHub · Interactive Profile" href="https://github.com/Shawaiz-Project/Shawaiz-Project">GitHub ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Offline Portfolio"><img src="media/icons/wifi.svg" loading="lazy" alt="Illustration for Offline Portfolio"></button></td>
+<th scope="row"><strong>Offline Portfolio</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Browse selected work and research with an offline fallback.<small>PWA · Service worker</small></td>
+<td class="urls"><a aria-label="GitHub · Offline Portfolio" href="https://github.com/Shawaiz-Project/shawaiz-project.github.io">GitHub ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Developer Portfolio"><img src="media/icons/monitor.svg" loading="lazy" alt="Illustration for Developer Portfolio"></button></td>
+<th scope="row"><strong>Developer Portfolio</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Present data science and software projects in a personal site.<small>React · TypeScript</small></td>
+<td class="urls"><a aria-label="Ask me · Developer Portfolio" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=Developer%20Portfolio">Ask me ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Interactive Greeting"><img src="media/icons/heart.svg" loading="lazy" alt="Illustration for Interactive Greeting"></button></td>
+<th scope="row"><strong>Interactive Greeting</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">A personal greeting experience with a sequence of interactive scenes.<small>Web</small></td>
+<td class="urls"><a aria-label="Ask me · Interactive Greeting" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=Interactive%20Greeting">Ask me ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-hub">
+<td><button class="visual" aria-label="Enlarge My Anime"><img src="media/icons/film.svg" loading="lazy" alt="Illustration for My Anime"></button></td>
+<th scope="row"><strong>My Anime</strong><small>Public · Shawaiz-hub</small></th>
+<td class="desc">Explore a categorized media library with detail and watch pages.<small>React · TypeScript</small></td>
+<td class="urls"><a aria-label="GitHub · My Anime" href="https://github.com/Shawaiz-hub/Anime">GitHub ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-hub">
+<td><button class="visual" aria-label="Enlarge KayoVerse"><img src="media/icons/play.svg" loading="lazy" alt="Illustration for KayoVerse"></button></td>
+<th scope="row"><strong>KayoVerse</strong><small>Public · Shawaiz-hub</small></th>
+<td class="desc">Browse a catalog of series and manage episodes through a Flask application.<small>Flask · Python</small></td>
+<td class="urls"><a aria-label="GitHub · KayoVerse" href="https://github.com/Shawaiz-hub/KayoVerse">GitHub ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-hub">
+<td><button class="visual" aria-label="Enlarge Modern Portfolio"><img src="media/icons/panels-top-left.svg" loading="lazy" alt="Illustration for Modern Portfolio"></button></td>
+<th scope="row"><strong>Modern Portfolio</strong><small>Public · Shawaiz-hub</small></th>
+<td class="desc">A React portfolio for exploring my professional work.<small>React · Vite</small></td>
+<td class="urls"><a aria-label="GitHub · Modern Portfolio" href="https://github.com/Shawaiz-hub/Modern-Portfolio-Shawaiz">GitHub ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-hub">
+<td><button class="visual" aria-label="Enlarge Portfolio Flask"><img src="media/icons/monitor.svg" loading="lazy" alt="Illustration for Portfolio Flask"></button></td>
+<th scope="row"><strong>Portfolio Flask</strong><small>Public · Shawaiz-hub</small></th>
+<td class="desc">Render a portfolio with server-side templates and contact forms.<small>Flask · Python</small></td>
+<td class="urls"><a aria-label="GitHub · Portfolio Flask" href="https://github.com/Shawaiz-hub/Portfolio-Flask">GitHub ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-hub">
+<td><button class="visual" aria-label="Enlarge Portfolio Flask · Revised"><img src="media/icons/code.svg" loading="lazy" alt="Illustration for Portfolio Flask · Revised"></button></td>
+<th scope="row"><strong>Portfolio Flask · Revised</strong><small>Public · Shawaiz-hub</small></th>
+<td class="desc">Revised server-rendered portfolio with content management.<small>Flask · Templates</small></td>
+<td class="urls"><a aria-label="GitHub · Portfolio Flask · Revised" href="https://github.com/Shawaiz-hub/PortFolio-New-Flask">GitHub ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-hub">
+<td><button class="visual" aria-label="Enlarge Interactive Portfolio Hub"><img src="media/icons/panels-top-left.svg" loading="lazy" alt="Illustration for Interactive Portfolio Hub"></button></td>
+<th scope="row"><strong>Interactive Portfolio Hub</strong><small>Public · Shawaiz-hub</small></th>
+<td class="desc">Explore a full-stack portfolio with a component-based interface.<small>TypeScript · React</small></td>
+<td class="urls"><a aria-label="GitHub · Interactive Portfolio Hub" href="https://github.com/Shawaiz-hub/Portfolio_Shawaiz">GitHub ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-hub">
+<td><button class="visual" aria-label="Enlarge Shawaiz Portfolio"><img src="media/icons/monitor.svg" loading="lazy" alt="Illustration for Shawaiz Portfolio"></button></td>
+<th scope="row"><strong>Shawaiz Portfolio</strong><small>Public · Shawaiz-hub</small></th>
+<td class="desc">A personal project showcase built using React and TypeScript.<small>React · Vite</small></td>
+<td class="urls"><a aria-label="GitHub · Shawaiz Portfolio" href="https://github.com/Shawaiz-hub/Shawaiz_Portfolio">GitHub ↗</a></td></tr>
+</tbody></table></div>
+<div class="group" data-group="Research" style="--accent:#c1a0ff">
+<table><caption>Research <output>6</output></caption>
+<thead><tr><th>Preview</th><th>Project</th><th>Overview &amp; technology</th><th>Links</th></tr></thead>
+<tbody>
+<tr data-access="Study" data-owner="">
+<td><button class="visual" aria-label="Enlarge TopoLite-KD"><img src="media/work/topolite-kd.jpg" loading="lazy" alt="Project artwork for TopoLite-KD"></button></td>
+<th scope="row"><strong>TopoLite-KD</strong><small>Study </small></th>
+<td class="desc">Study how a compact model learns from a larger teacher to classify COVID-19 CT slices.<small>Computer vision · Distillation</small></td>
+<td class="urls"><a aria-label="GitHub · TopoLite-KD" href="https://github.com/Shawaiz-Project/Research-Papers">GitHub ↗</a></td></tr>
+<tr data-access="Study" data-owner="">
+<td><button class="visual" aria-label="Enlarge FHIR Claim Analysis"><img src="media/icons/heart-pulse.svg" loading="lazy" alt="Illustration for FHIR Claim Analysis"></button></td>
+<th scope="row"><strong>FHIR Claim Analysis</strong><small>Study </small></th>
+<td class="desc">Explore healthcare claim rejection patterns using predictive models and retrieval of related records.<small>FHIR · ML · RAG</small></td>
+<td class="urls"><a aria-label="Ask me · FHIR Claim Analysis" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=FHIR%20Claim%20Analysis">Ask me ↗</a></td></tr>
+<tr data-access="Study" data-owner="">
+<td><button class="visual" aria-label="Enlarge Grass Segmentation"><img src="media/icons/sprout.svg" loading="lazy" alt="Illustration for Grass Segmentation"></button></td>
+<th scope="row"><strong>Grass Segmentation</strong><small>Study </small></th>
+<td class="desc">Separate cut and uncut grass in images using a hybrid image processing workflow.<small>MATLAB · Segmentation</small></td>
+<td class="urls"><a aria-label="Ask me · Grass Segmentation" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=Grass%20Segmentation">Ask me ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Data Failure Risk Equation"><img src="media/icons/gauge.svg" loading="lazy" alt="Illustration for Data Failure Risk Equation"></button></td>
+<th scope="row"><strong>Data Failure Risk Equation</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Combine missing values, data drift and model uncertainty into an explainable risk score.<small>Python · Monitoring · MLOps</small></td>
+<td class="urls"><a aria-label="GitHub · Data Failure Risk Equation" href="https://github.com/Shawaiz-Project/Data-Failure-Risk-Equation">GitHub ↗</a></td></tr>
+<tr data-access="Study" data-owner="">
+<td><button class="visual" aria-label="Enlarge Point-AD"><img src="media/icons/box.svg" loading="lazy" alt="Illustration for Point-AD"></button></td>
+<th scope="row"><strong>Point-AD</strong><small>Study </small></th>
+<td class="desc">Explore zero-shot anomaly detection for three-dimensional objects.<small>3D · Anomaly detection</small></td>
+<td class="urls"><a aria-label="GitHub · Point-AD" href="https://github.com/Shawaiz-Project/Research-Papers">GitHub ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Computer Vision Papers"><img src="media/icons/book-open.svg" loading="lazy" alt="Illustration for Computer Vision Papers"></button></td>
+<th scope="row"><strong>Computer Vision Papers</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Research notes and experiments on 3D anomaly detection and medical imaging.<small>Deep learning</small></td>
+<td class="urls"><a aria-label="GitHub · Computer Vision Papers" href="https://github.com/Shawaiz-Project/Research-Papers">GitHub ↗</a></td></tr>
+</tbody></table></div>
+<div class="group" data-group="Data" style="--accent:#ff9bc7">
+<table><caption>Data science &amp; analytics <output>14</output></caption>
+<thead><tr><th>Preview</th><th>Project</th><th>Overview &amp; technology</th><th>Links</th></tr></thead>
+<tbody>
+<tr data-access="Showcase" data-owner="">
+<td><button class="visual" aria-label="Enlarge SmartMine"><img src="media/work/smartmine.jpg" loading="lazy" alt="Project artwork for SmartMine"></button></td>
+<th scope="row"><strong>SmartMine</strong><small>Showcase </small></th>
+<td class="desc">Explore raw tables, preprocess columns and compare mining algorithms through interactive charts.<small>Python · React · TypeScript</small></td>
+<td class="urls"><a aria-label="Demo · SmartMine" href="https://advance-data-mining.vercel.app/">Demo ↗</a></td></tr>
+<tr data-access="Showcase" data-owner="">
+<td><button class="visual" aria-label="Enlarge MineFlow"><img src="media/icons/network.svg" loading="lazy" alt="Illustration for MineFlow"></button></td>
+<th scope="row"><strong>MineFlow</strong><small>Showcase </small></th>
+<td class="desc">Discover frequent itemsets and association rules, train classifiers and export results.<small>Apriori · FP-Growth · Naive Bayes</small></td>
+<td class="urls"><a aria-label="Demo · MineFlow" href="https://data-mining-v1.vercel.app/">Demo ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge CCMS Data Scraper"><img src="media/icons/table.svg" loading="lazy" alt="Illustration for CCMS Data Scraper"></button></td>
+<th scope="row"><strong>CCMS Data Scraper</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Turn complaint records into structured tables for analysis and reporting.<small>Data extraction · Automation</small></td>
+<td class="urls"><a aria-label="Demo · CCMS Data Scraper" href="https://ccms-data-scraper.vercel.app/">Demo ↗</a></td></tr>
+<tr data-access="Study" data-owner="">
+<td><button class="visual" aria-label="Enlarge Behavioral &amp; Financial Analysis"><img src="media/icons/chart-pie.svg" loading="lazy" alt="Illustration for Behavioral &amp; Financial Analysis"></button></td>
+<th scope="row"><strong>Behavioral &amp; Financial Analysis</strong><small>Study </small></th>
+<td class="desc">Investigate how customer behavior relates to financial patterns in a banking case study.<small>Statistics · Business intelligence</small></td>
+<td class="urls"><a aria-label="Ask me · Behavioral &amp; Financial Analysis" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=Behavioral%20%26%20Financial%20Analysis">Ask me ↗</a></td></tr>
+<tr data-access="Study" data-owner="">
+<td><button class="visual" aria-label="Enlarge Automated Reporting"><img src="media/icons/workflow.svg" loading="lazy" alt="Illustration for Automated Reporting"></button></td>
+<th scope="row"><strong>Automated Reporting</strong><small>Study </small></th>
+<td class="desc">Collect records through APIs, clean and transform them, then generate reports through linked workflows.<small>n8n · ETL · APIs</small></td>
+<td class="urls"><a aria-label="Ask me · Automated Reporting" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=Automated%20Reporting">Ask me ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge BISE Gujranwala"><img src="media/icons/graduation-cap.svg" loading="lazy" alt="Illustration for BISE Gujranwala"></button></td>
+<th scope="row"><strong>BISE Gujranwala</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Explore SSC examination outcomes through an interactive results dashboard.<small>Education · Analytics</small></td>
+<td class="urls"><a aria-label="GitHub · BISE Gujranwala" href="https://github.com/Shawaiz-Project/Bise-GRW-Matric-Result-Analysis">GitHub ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Analytics Lab"><img src="media/icons/chart-column.svg" loading="lazy" alt="Illustration for Analytics Lab"></button></td>
+<th scope="row"><strong>Analytics Lab</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Study cohort retention, Excel reconciliation and sales performance with hands-on datasets.<small>Excel · SQL · Analytics</small></td>
+<td class="urls"><a aria-label="GitHub · Analytics Lab" href="https://github.com/Shawaiz-Project/Data-Analyst">GitHub ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Credit Score Analyzer"><img src="media/icons/chart-line.svg" loading="lazy" alt="Illustration for Credit Score Analyzer"></button></td>
+<th scope="row"><strong>Credit Score Analyzer</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Explore how individual features contribute to a credit scoring model’s output.<small>Model interpretation · Finance</small></td>
+<td class="urls"><a aria-label="Ask me · Credit Score Analyzer" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=Credit%20Score%20Analyzer">Ask me ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Assessment Builder"><img src="media/icons/clipboard-list.svg" loading="lazy" alt="Illustration for Assessment Builder"></button></td>
+<th scope="row"><strong>Assessment Builder</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Create custom assessments and compare score summaries across reports.<small>Reporting · Visualization</small></td>
+<td class="urls"><a aria-label="Ask me · Assessment Builder" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=Assessment%20Builder">Ask me ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge SmartMine API"><img src="media/icons/database.svg" loading="lazy" alt="Illustration for SmartMine API"></button></td>
+<th scope="row"><strong>SmartMine API</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Archived Flask service for preprocessing, association rules and classification.<small>Python · Flask</small></td>
+<td class="urls"><a aria-label="GitHub · SmartMine API" href="https://github.com/Shawaiz-Project/Backend_Data_Mining">GitHub ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Evaluation Charts"><img src="media/icons/chart-pie.svg" loading="lazy" alt="Illustration for Evaluation Charts"></button></td>
+<th scope="row"><strong>Evaluation Charts</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Compare workload distributions and classifier confusion matrices.<small>Visualization</small></td>
+<td class="urls"><a aria-label="GitHub · Evaluation Charts" href="https://github.com/Shawaiz-Project/Datasets">GitHub ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Result Card Workbook"><img src="media/icons/table.svg" loading="lazy" alt="Illustration for Result Card Workbook"></button></td>
+<th scope="row"><strong>Result Card Workbook</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Spreadsheet template for organizing academic results.<small>Excel</small></td>
+<td class="urls"><a aria-label="GitHub · Result Card Workbook" href="https://github.com/Shawaiz-Project/Excel-Word">GitHub ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-hub">
+<td><button class="visual" aria-label="Enlarge SmartMine Flask Service"><img src="media/icons/database.svg" loading="lazy" alt="Illustration for SmartMine Flask Service"></button></td>
+<th scope="row"><strong>SmartMine Flask Service</strong><small>Public · Shawaiz-hub</small></th>
+<td class="desc">Hub edition of the data mining backend for tabular data.<small>Flask · Python</small></td>
+<td class="urls"><a aria-label="GitHub · SmartMine Flask Service" href="https://github.com/Shawaiz-hub/Backend_Data_Mining">GitHub ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-hub">
+<td><button class="visual" aria-label="Enlarge Clinic Location Analytics"><img src="media/icons/map-pin.svg" loading="lazy" alt="Illustration for Clinic Location Analytics"></button></td>
+<th scope="row"><strong>Clinic Location Analytics</strong><small>Public · Shawaiz-hub</small></th>
+<td class="desc">Compare patient areas and time trends for clinic location planning.<small>React · Analytics</small></td>
+<td class="urls"><a aria-label="GitHub · Clinic Location Analytics" href="https://github.com/Shawaiz-hub/clinic-shawaiz">GitHub ↗</a></td></tr>
+</tbody></table></div>
+<div class="group" data-group="Apps" style="--accent:#ffbb82">
+<table><caption>Mobile &amp; business apps <output>10</output></caption>
+<thead><tr><th>Preview</th><th>Project</th><th>Overview &amp; technology</th><th>Links</th></tr></thead>
+<tbody>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge AgriSmart"><img src="media/work/agrismart.jpg" loading="lazy" alt="Project artwork for AgriSmart"></button></td>
+<th scope="row"><strong>AgriSmart</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Connect a mobile farming interface to a shared backend for crop and field decisions.<small>Agriculture · Mobile · APIs</small></td>
+<td class="urls"><a aria-label="GitHub · AgriSmart" href="https://github.com/Shawaiz-Project/AgriSmart-Mobile-and-web-App-v1">GitHub ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge ARCLine POS"><img src="media/work/arcline-pos.jpg" loading="lazy" alt="Project artwork for ARCLine POS"></button></td>
+<th scope="row"><strong>ARCLine POS</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Record sales and manage inventory at a checkout that works offline.<small>Desktop · Retail · Offline</small></td>
+<td class="urls"><a aria-label="Ask me · ARCLine POS" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=ARCLine%20POS">Ask me ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Evershine Academy"><img src="media/work/evershine.jpg" loading="lazy" alt="Project artwork for Evershine Academy"></button></td>
+<th scope="row"><strong>Evershine Academy</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Bring learning resources and school administration into one multi-campus platform.<small>Education · LMS · Android</small></td>
+<td class="urls"><a aria-label="GitHub · Evershine Academy" href="https://github.com/Shawaiz-Project/EverShineAcademy-App">GitHub ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Aegis Vault"><img src="media/icons/lock.svg" loading="lazy" alt="Illustration for Aegis Vault"></button></td>
+<th scope="row"><strong>Aegis Vault</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Organize personal media locally with an offline Android interface.<small>Android · On-device storage</small></td>
+<td class="urls"><a aria-label="Ask me · Aegis Vault" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=Aegis%20Vault">Ask me ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge AI Math Suite"><img src="media/icons/sigma.svg" loading="lazy" alt="Illustration for AI Math Suite"></button></td>
+<th scope="row"><strong>AI Math Suite</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Practice mathematical reasoning through interactive activities and games.<small>Education · Mathematics</small></td>
+<td class="urls"><a aria-label="Ask me · AI Math Suite" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=AI%20Math%20Suite">Ask me ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Payroll Manager"><img src="media/icons/wallet.svg" loading="lazy" alt="Illustration for Payroll Manager"></button></td>
+<th scope="row"><strong>Payroll Manager</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Organize pay periods and employee compensation records in a payroll interface.<small>HR · Operations</small></td>
+<td class="urls"><a aria-label="Ask me · Payroll Manager" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=Payroll%20Manager">Ask me ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Offline Media Player"><img src="media/icons/play.svg" loading="lazy" alt="Illustration for Offline Media Player"></button></td>
+<th scope="row"><strong>Offline Media Player</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Watch locally stored videos with playback controls that work without a connection.<small>Video · Offline</small></td>
+<td class="urls"><a aria-label="Ask me · Offline Media Player" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=Offline%20Media%20Player">Ask me ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Pizza POS"><img src="media/icons/pizza.svg" loading="lazy" alt="Illustration for Pizza POS"></button></td>
+<th scope="row"><strong>Pizza POS</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Collect menu selections and manage restaurant orders at checkout.<small>Hospitality · Retail</small></td>
+<td class="urls"><a aria-label="Ask me · Pizza POS" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=Pizza%20POS">Ask me ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Payroll Manager · Alternative build"><img src="media/icons/wallet.svg" loading="lazy" alt="Illustration for Payroll Manager · Alternative build"></button></td>
+<th scope="row"><strong>Payroll Manager · Alternative build</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">A second implementation of payroll and employee workflows.<small>HR · Operations</small></td>
+<td class="urls"><a aria-label="Ask me · Payroll Manager · Alternative build" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=Payroll%20Manager%20%C2%B7%20Alternative%20build">Ask me ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Retail Operations"><img src="media/icons/shopping-bag.svg" loading="lazy" alt="Illustration for Retail Operations"></button></td>
+<th scope="row"><strong>Retail Operations</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Connect the cash register to procurement, stock and sales history.<small>Retail · Reporting</small></td>
+<td class="urls"><a aria-label="Ask me · Retail Operations" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=Retail%20Operations">Ask me ↗</a></td></tr>
+</tbody></table></div>
+<div class="group" data-group="Tools" style="--accent:#88e5ff">
+<table><caption>Tools &amp; automation <output>16</output></caption>
+<thead><tr><th>Preview</th><th>Project</th><th>Overview &amp; technology</th><th>Links</th></tr></thead>
+<tbody>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Uploadly"><img src="media/work/uploadly.png" loading="lazy" alt="Project artwork for Uploadly"></button></td>
+<th scope="row"><strong>Uploadly</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Share files and snippets using links or QR codes with access and expiry controls.<small>Django · File sharing</small></td>
+<td class="urls"><a aria-label="GitHub · Uploadly" href="https://github.com/Shawaiz-Project/Share-url-website">GitHub ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Digital Toolkit Hub"><img src="media/icons/wrench.svg" loading="lazy" alt="Illustration for Digital Toolkit Hub"></button></td>
+<th scope="row"><strong>Digital Toolkit Hub</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Explore math calculators, data visualizations and operating system simulations in one workspace.<small>React · Vite · TypeScript</small></td>
+<td class="urls"><a aria-label="Demo · Digital Toolkit Hub" href="https://digital-toolkit-hub.vercel.app/">Demo ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Content Hub"><img src="media/icons/images.svg" loading="lazy" alt="Illustration for Content Hub"></button></td>
+<th scope="row"><strong>Content Hub</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Organize uploaded media and share content through web links.<small>Web · Media management</small></td>
+<td class="urls"><a aria-label="Demo · Content Hub" href="https://content-hub--almalm7329.replit.app/">Demo ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Trace Scope"><img src="media/icons/wifi.svg" loading="lazy" alt="Illustration for Trace Scope"></button></td>
+<th scope="row"><strong>Trace Scope</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Measure connection speed, latency and jitter, then compare past tests.<small>FastAPI · TypeScript</small></td>
+<td class="urls"><a aria-label="GitHub · Trace Scope" href="https://github.com/Shawaiz-Project/trace-scope">GitHub ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge ClipFetchHD"><img src="media/icons/video.svg" loading="lazy" alt="Illustration for ClipFetchHD"></button></td>
+<th scope="row"><strong>ClipFetchHD</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Process public media links in a web interface for saving authorized clips.<small>TypeScript · Media</small></td>
+<td class="urls"><a aria-label="GitHub · ClipFetchHD" href="https://github.com/Shawaiz-Project/clipfetchhd">GitHub ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge RecipeSifter"><img src="media/icons/utensils.svg" loading="lazy" alt="Illustration for RecipeSifter"></button></td>
+<th scope="row"><strong>RecipeSifter</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Extract ingredients and instructions from recipe pages into a focused reading view.<small>Content extraction · Web</small></td>
+<td class="urls"><a aria-label="Ask me · RecipeSifter" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=RecipeSifter">Ask me ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge BodyMetrics Hub"><img src="media/icons/calculator.svg" loading="lazy" alt="Illustration for BodyMetrics Hub"></button></td>
+<th scope="row"><strong>BodyMetrics Hub</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Explore BMI and body composition estimates using interactive calculators.<small>Health · Calculators</small></td>
+<td class="urls"><a aria-label="Ask me · BodyMetrics Hub" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=BodyMetrics%20Hub">Ask me ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Pocket Scan"><img src="media/icons/scan.svg" loading="lazy" alt="Illustration for Pocket Scan"></button></td>
+<th scope="row"><strong>Pocket Scan</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Turn document photos into readable scans on a mobile device.<small>Imaging · Documents</small></td>
+<td class="urls"><a aria-label="Ask me · Pocket Scan" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=Pocket%20Scan">Ask me ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge CPU Scheduler"><img src="media/icons/cpu.svg" loading="lazy" alt="Illustration for CPU Scheduler"></button></td>
+<th scope="row"><strong>CPU Scheduler</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Visualize how scheduling policies affect process execution order and waiting times.<small>Operating systems · Simulation</small></td>
+<td class="urls"><a aria-label="Ask me · CPU Scheduler" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=CPU%20Scheduler">Ask me ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge WebToApp"><img src="media/icons/smartphone.svg" loading="lazy" alt="Illustration for WebToApp"></button></td>
+<th scope="row"><strong>WebToApp</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Prepare website wrappers for mobile and desktop distribution.<small>Android · Desktop</small></td>
+<td class="urls"><a aria-label="Ask me · WebToApp" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=WebToApp">Ask me ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge SEO Performance Checker"><img src="media/icons/search.svg" loading="lazy" alt="Illustration for SEO Performance Checker"></button></td>
+<th scope="row"><strong>SEO Performance Checker</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Review web page URLs and organize search optimization findings.<small>Web analytics · SEO</small></td>
+<td class="urls"><a aria-label="Ask me · SEO Performance Checker" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=SEO%20Performance%20Checker">Ask me ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge GitHub File Uploader"><img src="media/icons/upload.svg" loading="lazy" alt="Illustration for GitHub File Uploader"></button></td>
+<th scope="row"><strong>GitHub File Uploader</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Select files in a browser and send them to a repository through a dedicated upload interface.<small>React · Express</small></td>
+<td class="urls"><a aria-label="Ask me · GitHub File Uploader" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=GitHub%20File%20Uploader">Ask me ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge DataScraper Pro"><img src="media/icons/table.svg" loading="lazy" alt="Illustration for DataScraper Pro"></button></td>
+<th scope="row"><strong>DataScraper Pro</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Structure web data and review collection history and analytics.<small>Web · Automation</small></td>
+<td class="urls"><a aria-label="Ask me · DataScraper Pro" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=DataScraper%20Pro">Ask me ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge RecipeSifter · Alternative build"><img src="media/icons/utensils.svg" loading="lazy" alt="Illustration for RecipeSifter · Alternative build"></button></td>
+<th scope="row"><strong>RecipeSifter · Alternative build</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">A second version of the recipe reading interface.<small>Web · Recipes</small></td>
+<td class="urls"><a aria-label="Ask me · RecipeSifter · Alternative build" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=RecipeSifter%20%C2%B7%20Alternative%20build">Ask me ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Media Link Utility"><img src="media/icons/video.svg" loading="lazy" alt="Illustration for Media Link Utility"></button></td>
+<th scope="row"><strong>Media Link Utility</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Manage media links for authorized downloads.<small>Web · Video</small></td>
+<td class="urls"><a aria-label="Ask me · Media Link Utility" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=Media%20Link%20Utility">Ask me ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-hub">
+<td><button class="visual" aria-label="Enlarge Image to Text Toolkit"><img src="media/icons/scan.svg" loading="lazy" alt="Illustration for Image to Text Toolkit"></button></td>
+<th scope="row"><strong>Image to Text Toolkit</strong><small>Public · Shawaiz-hub</small></th>
+<td class="desc">Extract text from images and clean documents with browser tools.<small>OCR · TypeScript</small></td>
+<td class="urls"><a aria-label="GitHub · Image to Text Toolkit" href="https://github.com/Shawaiz-hub/image-whisper-extract">GitHub ↗</a></td></tr>
+</tbody></table></div>
+<div class="group" data-group="Learn" style="--accent:#d2e889">
+<table><caption>Learning &amp; resources <output>16</output></caption>
+<thead><tr><th>Preview</th><th>Project</th><th>Overview &amp; technology</th><th>Links</th></tr></thead>
+<tbody>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Media Assets"><img src="media/icons/film.svg" loading="lazy" alt="Illustration for Media Assets"></button></td>
+<th scope="row"><strong>Media Assets</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">WebM icon and media resources used across web pages.<small>WebM</small></td>
+<td class="urls"><a aria-label="GitHub · Media Assets" href="https://github.com/Shawaiz-Project/Assets">GitHub ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Computer Networking"><img src="media/icons/network.svg" loading="lazy" alt="Illustration for Computer Networking"></button></td>
+<th scope="row"><strong>Computer Networking</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Measure browser latency and observe connection reuse.<small>Networking</small></td>
+<td class="urls"><a aria-label="GitHub · Computer Networking" href="https://github.com/Shawaiz-Project/Computer-Networking">GitHub ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Data Science Exercises"><img src="media/icons/chart-line.svg" loading="lazy" alt="Illustration for Data Science Exercises"></button></td>
+<th scope="row"><strong>Data Science Exercises</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Compare classification errors and choose evaluation metrics.<small>Model evaluation</small></td>
+<td class="urls"><a aria-label="GitHub · Data Science Exercises" href="https://github.com/Shawaiz-Project/Data-Science">GitHub ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Data Scientist Study Guide"><img src="media/icons/book-open.svg" loading="lazy" alt="Illustration for Data Scientist Study Guide"></button></td>
+<th scope="row"><strong>Data Scientist Study Guide</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Frame a business question and check for leakage in an analysis.<small>Analytics</small></td>
+<td class="urls"><a aria-label="GitHub · Data Scientist Study Guide" href="https://github.com/Shawaiz-Project/Data-Scientist">GitHub ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Information Security"><img src="media/icons/lock.svg" loading="lazy" alt="Illustration for Information Security"></button></td>
+<th scope="row"><strong>Information Security</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Explore privacy considerations for file retention and backups.<small>Privacy</small></td>
+<td class="urls"><a aria-label="GitHub · Information Security" href="https://github.com/Shawaiz-Project/Information-Security-">GitHub ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Java Exercises"><img src="media/icons/code.svg" loading="lazy" alt="Illustration for Java Exercises"></button></td>
+<th scope="row"><strong>Java Exercises</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Practice console input, grading and loan calculations.<small>Java</small></td>
+<td class="urls"><a aria-label="GitHub · Java Exercises" href="https://github.com/Shawaiz-Project/Java">GitHub ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Machine Learning Index"><img src="media/icons/brain.svg" loading="lazy" alt="Illustration for Machine Learning Index"></button></td>
+<th scope="row"><strong>Machine Learning Index</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Starting points for classification, retrieval and vision projects.<small>ML</small></td>
+<td class="urls"><a aria-label="GitHub · Machine Learning Index" href="https://github.com/Shawaiz-Project/Machine-Learning-Projects">GitHub ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge MATLAB Exercises"><img src="media/icons/sigma.svg" loading="lazy" alt="Illustration for MATLAB Exercises"></button></td>
+<th scope="row"><strong>MATLAB Exercises</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Practice array operations and calculating averages.<small>MATLAB</small></td>
+<td class="urls"><a aria-label="GitHub · MATLAB Exercises" href="https://github.com/Shawaiz-Project/MATLAB">GitHub ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Processes in C"><img src="media/icons/cpu.svg" loading="lazy" alt="Illustration for Processes in C"></button></td>
+<th scope="row"><strong>Processes in C</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Compare process and parent IDs in a Linux shell.<small>C · Linux</small></td>
+<td class="urls"><a aria-label="GitHub · Processes in C" href="https://github.com/Shawaiz-Project/Operating-System-in-C">GitHub ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Private Workspace"><img src="media/icons/lock.svg" loading="lazy" alt="Illustration for Private Workspace"></button></td>
+<th scope="row"><strong>Private Workspace</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Personal working files kept outside the public project collection.<small>Personal</small></td>
+<td class="urls"><a aria-label="Ask me · Private Workspace" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=Private%20Workspace">Ask me ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge SmartMine Media"><img src="media/icons/images.svg" loading="lazy" alt="Illustration for SmartMine Media"></button></td>
+<th scope="row"><strong>SmartMine Media</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Public visual assets for the data mining platform.<small>PNG</small></td>
+<td class="urls"><a aria-label="GitHub · SmartMine Media" href="https://github.com/Shawaiz-Project/public-Images">GitHub ↗</a></td></tr>
+<tr data-access="Private" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Python Workspace"><img src="media/icons/code.svg" loading="lazy" alt="Illustration for Python Workspace"></button></td>
+<th scope="row"><strong>Python Workspace</strong><small>Private · Shawaiz-Project</small></th>
+<td class="desc">Private working material for Python study.<small>Python</small></td>
+<td class="urls"><a aria-label="Ask me · Python Workspace" href="mailto:shawaiz.datascience.soft.eng@gmail.com?subject=Python%20Workspace">Ask me ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge R Exercises"><img src="media/icons/sigma.svg" loading="lazy" alt="Illustration for R Exercises"></button></td>
+<th scope="row"><strong>R Exercises</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Calculate summary statistics with numeric vectors.<small>R</small></td>
+<td class="urls"><a aria-label="GitHub · R Exercises" href="https://github.com/Shawaiz-Project/R">GitHub ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge Introduction to GitHub"><img src="media/icons/git-branch.svg" loading="lazy" alt="Illustration for Introduction to GitHub"></button></td>
+<th scope="row"><strong>Introduction to GitHub</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Practice branching, commits and pull requests in a guided exercise.<small>GitHub Skills</small></td>
+<td class="urls"><a aria-label="GitHub · Introduction to GitHub" href="https://github.com/Shawaiz-Project/skills-introduction-to-github">GitHub ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-hub">
+<td><button class="visual" aria-label="Enlarge Shawaiz Hub Profile"><img src="media/icons/book-open.svg" loading="lazy" alt="Illustration for Shawaiz Hub Profile"></button></td>
+<th scope="row"><strong>Shawaiz Hub Profile</strong><small>Public · Shawaiz-hub</small></th>
+<td class="desc">Profile README for my second GitHub account.<small>Markdown</small></td>
+<td class="urls"><a aria-label="GitHub · Shawaiz Hub Profile" href="https://github.com/Shawaiz-hub/Shawaiz-hub">GitHub ↗</a></td></tr>
+<tr data-access="Public" data-owner="Shawaiz-Project">
+<td><button class="visual" aria-label="Enlarge SQL Exercises"><img src="media/icons/database.svg" loading="lazy" alt="Illustration for SQL Exercises"></button></td>
+<th scope="row"><strong>SQL Exercises</strong><small>Public · Shawaiz-Project</small></th>
+<td class="desc">Practice aggregates and common table expressions.<small>SQL</small></td>
+<td class="urls"><a aria-label="GitHub · SQL Exercises" href="https://github.com/Shawaiz-Project/SQL">GitHub ↗</a></td></tr>
+</tbody></table></div>
+<!-- /projects -->
         </div>
-        <button id="more" hidden>Show more projects ↓</button
-        ><button id="reset" hidden>Clear search and filters</button>
       </section>
-      <dialog aria-labelledby="caption">
+      <dialog id="zoom" aria-labelledby="caption">
         <form method="dialog">
           <button aria-label="Close preview">×</button>
         </form>
@@ -1636,8 +618,34 @@
         <h3 id="caption"></h3>
         <p></p>
       </dialog>
+      <section id="tech">
+        <div class="label">02 / Technology</div>
+        <h2>My toolkit<span>.</span></h2>
+        <div id="skills">
+          <!-- skills -->
+<article style="--accent:#73f1d4"><small>01 / SmartMine</small>
+<h3>Data analysis</h3><p>Clean and compare tabular data.</p><div><em>Python</em><em>SQL</em><em>pandas</em><em>NumPy</em><em>Excel</em></div>
+<a href="#work" data-example="SmartMine">View project ↓</a></article>
+<article style="--accent:#86c2ff"><small>02 / House Price Prediction</small>
+<h3>Machine learning</h3><p>Evaluate models and explain predictions.</p><div><em>scikit-learn</em><em>XGBoost</em><em>PyTorch</em></div>
+<a href="#work" data-example="House Price Prediction">View project ↓</a></article>
+<article style="--accent:#c1a0ff"><small>03 / EvoRAG</small>
+<h3>Retrieval &amp; language</h3><p>Trace model answers to source documents.</p><div><em>LLMs</em><em>RAG</em><em>NLP</em><em>AI agents</em></div>
+<a href="#work" data-example="EvoRAG">View project ↓</a></article>
+<article style="--accent:#ff9bc7"><small>04 / Shanakht</small>
+<h3>Computer vision</h3><p>Classify images and extract text.</p><div><em>OpenCV</em><em>OCR</em><em>MATLAB</em></div>
+<a href="#work" data-example="Shanakht">View project ↓</a></article>
+<article style="--accent:#ffbb82"><small>05 / Uploadly</small>
+<h3>Web engineering</h3><p>Connect user interfaces to backend services.</p><div><em>React</em><em>TypeScript</em><em>Flask</em><em>Django</em></div>
+<a href="#work" data-example="Uploadly">View project ↓</a></article>
+<article style="--accent:#88e5ff"><small>06 / Data Failure Risk Equation</small>
+<h3>MLOps &amp; automation</h3><p>Check data quality and automate delivery.</p><div><em>Docker</em><em>GitHub Actions</em><em>n8n</em><em>APIs</em></div>
+<a href="#work" data-example="Data Failure Risk Equation">View project ↓</a></article>
+<!-- /skills -->
+        </div>
+      </section>
       <section id="research">
-        <div class="label">02 &nbsp; / &nbsp; Research</div>
+        <div class="label">03 &nbsp; / &nbsp; Research</div>
         <h2>Questions I explore<span>.</span></h2>
         <details open>
           <summary>
@@ -1674,7 +682,7 @@
         </details>
       </section>
       <section id="about">
-        <div class="label">03 &nbsp; / &nbsp; About</div>
+        <div class="label">04 &nbsp; / &nbsp; About</div>
         <h2>Beyond the model<span>.</span></h2>
         <div class="bio">
           <img src="media/work/profile.jpg" alt="Shawaiz Ali" loading="lazy" />
@@ -1705,14 +713,13 @@
             >
           </div>
           <div class="stack">
-            <h3>Data &amp; analytics</h3>
-            Python · SQL · pandas · NumPy
-            <h3>Machine learning</h3>
-            scikit-learn · Computer vision · RAG
-            <h3>Applications &amp; MLOps</h3>
-            React · Flask · Docker · GitHub Actions
-            <h3>Automation &amp; analysis</h3>
-            n8n · APIs · Excel · MATLAB
+            <h3>More work on GitHub</h3>
+            <p>
+              Find my research and applications on Shawaiz-Project, and earlier
+              web projects and analytics tools on Shawaiz-hub.
+            </p>
+            <a href="https://github.com/Shawaiz-Project">Shawaiz-Project ↗</a> ·
+            <a href="https://github.com/Shawaiz-hub">Shawaiz-hub ↗</a>
           </div>
         </div>
       </section>
@@ -1735,7 +742,7 @@
         /></picture>
       </section>
       <section id="contact">
-        <div class="label">04 &nbsp; / &nbsp; Contact</div>
+        <div class="label">05 &nbsp; / &nbsp; Contact</div>
         <h2>Let’s <span>collaborate.</span></h2>
         <p>Have a dataset, a research question or a prototype in mind?</p>
         <a class="email" href="mailto:shawaiz.datascience.soft.eng@gmail.com"

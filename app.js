@@ -1,67 +1,89 @@
 const $ = (selector) => document.querySelector(selector);
-const cards = [...document.querySelectorAll(".card")];
-const search = $("input[type=search]");
-let category = "All",
-  limit = 9;
-function update() {
+const search = $("#search"),
+  account = $("#owner"),
+  access = $("#access");
+const filters = [...document.querySelectorAll("[data-category]")];
+const groups = [...document.querySelectorAll(".group")].map((group) => ({
+  group,
+  rows: [...group.querySelectorAll("tbody tr")].map((row) => ({
+    row,
+    text: row.textContent.toLowerCase(),
+  })),
+}));
+let category = "";
+function filter() {
   const query = search.value.trim().toLowerCase();
-  const matches = cards.filter(
-    (card) =>
-      (category === "All" ||
-        category === card.dataset.type ||
-        category === card.dataset.access) &&
-      card.textContent.toLowerCase().includes(query),
-  );
-  const showing = new Set(matches.slice(0, limit));
-  for (const card of cards) card.hidden = !showing.has(card);
-  for (const button of $("#filters").children)
-    button.setAttribute("aria-pressed", button.textContent === category);
-  $("#results").textContent = matches.length
-    ? "Showing " + showing.size + " of " + matches.length + " projects"
-    : "No matching projects. Try another search.";
-  $("#more").hidden = matches.length <= limit;
-  $("#reset").hidden = !query && category === "All";
+  let total = 0;
+  for (const { group, rows } of groups) {
+    let count = 0;
+    for (const { row, text } of rows) {
+      row.hidden = Boolean(
+        (category && category !== group.dataset.group) ||
+        (account.value && row.dataset.owner !== account.value) ||
+        (access.value && row.dataset.access !== access.value) ||
+        !text.includes(query),
+      );
+      if (!row.hidden) count++;
+    }
+    group.hidden = !count;
+    group.querySelector("output").value = count;
+    total += count;
+  }
+  for (const button of filters)
+    button.setAttribute("aria-pressed", button.dataset.category === category);
+  $("#results").value = total
+    ? total +
+      " of " +
+      document.querySelectorAll("#library tbody tr").length +
+      " entries"
+    : "No matches. Try another term or clear filters.";
+  $("#clear").hidden = !(category || query || account.value || access.value);
 }
-function select(value) {
-  category = value;
-  limit = 9;
-  update();
+function reset(query = "") {
+  search.value = query;
+  category = account.value = access.value = "";
+  filter();
 }
 $("#controls").hidden = false;
-$("#filters").onclick = (e) => {
-  if (e.target.matches("button")) select(e.target.textContent);
-};
-search.oninput = () => select(category);
-$("#more").onclick = () => {
-  const first = cards.filter((c) => !c.hidden).length;
-  limit += 9;
-  update();
-  cards
-    .filter((c) => !c.hidden)
-    [first]?.querySelector("button")
-    .focus({ preventScroll: true });
-};
-$("#reset").onclick = () => {
-  search.value = "";
-  select("All");
+for (const button of filters)
+  button.onclick = () => {
+    category = button.dataset.category;
+    filter();
+  };
+search.oninput = account.onchange = access.onchange = filter;
+$("#clear").onclick = () => {
+  reset();
   search.focus();
 };
-update();
-const preview = $("dialog");
-$(".grid").onclick = (e) => {
-  const visual = e.target.closest(".visual");
-  if (!visual) return;
-  const card = visual.closest("article");
-  $("#art").replaceChildren(visual.firstElementChild.cloneNode(true));
-  $("#caption").textContent = card
-    .querySelector("h3")
-    .textContent.replace(" ↗", "");
-  preview.querySelector("p").textContent = card.querySelector("p").textContent;
-  preview.showModal();
+for (const link of document.querySelectorAll("[data-example]")) {
+  link.onclick = () => reset(link.dataset.example);
+}
+filter();
+const zoom = $("#zoom"),
+  film = $("#film"),
+  video = $("video");
+$("#library").onclick = (event) => {
+  const button = event.target.closest(".visual");
+  if (!button) return;
+  const row = button.closest("tr");
+  const image = button.querySelector("img").cloneNode();
+  image.loading = "eager";
+  $("#art").replaceChildren(image);
+  $("#caption").textContent = row.querySelector("strong").textContent;
+  $("#zoom p").textContent = row.querySelector(".desc").firstChild.textContent;
+  zoom.showModal();
 };
-preview.onclick = (e) => {
-  if (e.target === preview) preview.close();
+$("#watch").onclick = () => {
+  film.showModal();
+  video.play().catch(() => {
+    /* Native controls still allow manual playback. */
+  });
 };
+film.onclose = () => video.pause();
+for (const dialog of [zoom, film])
+  dialog.onclick = (e) => {
+    if (e.target === dialog) dialog.close();
+  };
 const canvas = document.querySelector("canvas");
 const ctx = canvas.getContext("2d");
 const motion = document.querySelector("#motion");
@@ -119,6 +141,7 @@ function animate(now) {
 }
 function sync() {
   cancelAnimationFrame(frame);
+  document.body.classList.toggle("paused", paused);
   motion.textContent = paused ? "▷" : "Ⅱ";
   motion.setAttribute(
     "aria-label",
