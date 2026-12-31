@@ -1,17 +1,67 @@
-const filters = document.querySelector("#filters");
-filters.hidden = false;
-filters.addEventListener("click", (event) => {
-  const selected = event.target.closest("button");
-  if (!selected) return;
-  for (const button of filters.children)
-    button.setAttribute("aria-pressed", button === selected);
-  for (const card of document.querySelectorAll(".card")) {
-    card.hidden =
-      selected.textContent !== "All" &&
-      selected.textContent !== card.dataset.type;
-  }
-});
-
+const $ = (selector) => document.querySelector(selector);
+const cards = [...document.querySelectorAll(".card")];
+const search = $("input[type=search]");
+let category = "All",
+  limit = 9;
+function update() {
+  const query = search.value.trim().toLowerCase();
+  const matches = cards.filter(
+    (card) =>
+      (category === "All" ||
+        category === card.dataset.type ||
+        category === card.dataset.access) &&
+      card.textContent.toLowerCase().includes(query),
+  );
+  const showing = new Set(matches.slice(0, limit));
+  for (const card of cards) card.hidden = !showing.has(card);
+  for (const button of $("#filters").children)
+    button.setAttribute("aria-pressed", button.textContent === category);
+  $("#results").textContent = matches.length
+    ? "Showing " + showing.size + " of " + matches.length + " projects"
+    : "No matching projects. Try another search.";
+  $("#more").hidden = matches.length <= limit;
+  $("#reset").hidden = !query && category === "All";
+}
+function select(value) {
+  category = value;
+  limit = 9;
+  update();
+}
+$("#controls").hidden = false;
+$("#filters").onclick = (e) => {
+  if (e.target.matches("button")) select(e.target.textContent);
+};
+search.oninput = () => select(category);
+$("#more").onclick = () => {
+  const first = cards.filter((c) => !c.hidden).length;
+  limit += 9;
+  update();
+  cards
+    .filter((c) => !c.hidden)
+    [first]?.querySelector("button")
+    .focus({ preventScroll: true });
+};
+$("#reset").onclick = () => {
+  search.value = "";
+  select("All");
+  search.focus();
+};
+update();
+const preview = $("dialog");
+$(".grid").onclick = (e) => {
+  const visual = e.target.closest(".visual");
+  if (!visual) return;
+  const card = visual.closest("article");
+  $("#art").replaceChildren(visual.firstElementChild.cloneNode(true));
+  $("#caption").textContent = card
+    .querySelector("h3")
+    .textContent.replace(" ↗", "");
+  preview.querySelector("p").textContent = card.querySelector("p").textContent;
+  preview.showModal();
+};
+preview.onclick = (e) => {
+  if (e.target === preview) preview.close();
+};
 const canvas = document.querySelector("canvas");
 const ctx = canvas.getContext("2d");
 const motion = document.querySelector("#motion");
